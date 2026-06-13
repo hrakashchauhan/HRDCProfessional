@@ -1,0 +1,100 @@
+import type { Article } from "../types";
+
+export const articles: Article[] = [
+  {
+    slug: "hr-seat-at-the-strategy-table",
+    title: "Why HR Needs a Seat at the Strategy Table — Not Just a Chair in the Room",
+    excerpt:
+      "Being invited to the meeting isn't the same as shaping the decision. Here's how HR earns real strategic influence.",
+    author: "Ananya Iyer",
+    authorRole: "VP People, SaaS",
+    readMins: 6,
+    category: "Strategy",
+    date: "2026-06-02",
+    body: [
+      "There's a quiet frustration that almost every senior HR leader knows: you're in the room, but you're not in the decision. You get the agenda after it's set. You're asked to 'operationalise' a strategy you had no hand in shaping.",
+      "The gap isn't access — it's influence. And influence is built long before the meeting starts. It comes from speaking the language of the business, bringing data instead of opinions, and connecting every people decision to an outcome the CEO already cares about.",
+      "Start with the metrics that move the business: revenue per employee, regretted attrition in critical roles, time-to-productivity. When you frame talent as a lever on those numbers, people stop seeing HR as a cost centre and start seeing it as a growth function.",
+      "The seat at the table isn't given. It's earned — one well-evidenced, business-anchored recommendation at a time.",
+    ],
+  },
+  {
+    slug: "the-quiet-burnout-in-hr",
+    title: "The Quiet Burnout No One Talks About in HR",
+    excerpt:
+      "We hold space for everyone else's stress. Who holds it for us? A candid look at the cost of caring as a profession.",
+    author: "Rohit Menon",
+    authorRole: "HRBP, Manufacturing",
+    readMins: 5,
+    category: "Wellbeing",
+    date: "2026-05-21",
+    body: [
+      "HR is emotional labour dressed up as administrative work. You absorb the layoffs, the grievances, the 2 a.m. messages from a manager who doesn't know what to do. And then you go home and do it again tomorrow.",
+      "The hardest part is that we're supposed to be the strong ones — the people who fix everyone else's problems. Admitting we're struggling can feel like a professional failure.",
+      "It isn't. Setting boundaries, leaning on peers who actually understand the job, and naming the weight out loud are not weaknesses. They're how you stay in this work for the long haul without losing yourself to it.",
+      "You hold everyone together. Let the community hold you, too.",
+    ],
+  },
+  {
+    slug: "hiring-process-candidates-respect",
+    title: "Designing a Hiring Process Candidates Actually Respect",
+    excerpt:
+      "Every drop-off is a story about your brand. Seven changes that turn your funnel into a reputation engine.",
+    author: "Sara Pinto",
+    authorRole: "Head of TA, D2C",
+    readMins: 8,
+    category: "Recruitment",
+    date: "2026-05-09",
+    body: [
+      "Your hiring process is the most-experienced part of your employer brand. Far more people go through your funnel than ever join your company — and every one of them tells their friends about it.",
+      "The fixes are rarely expensive. Reply to every applicant. Tell people how long things will take, then keep your word. Make interviews a two-way conversation, not an interrogation. Give feedback when you say no.",
+      "Respect compounds. Candidates who felt seen reapply, refer, and buy. Candidates who felt ghosted warn everyone they know.",
+      "Treat your process like a product, and your reputation like the metric it actually is.",
+    ],
+  },
+  {
+    slug: "first-90-days-as-an-hrbp",
+    title: "Your First 90 Days as an HRBP",
+    excerpt: "A practical playbook for landing well in a high-stakes business-partner role.",
+    author: "Karthik Reddy",
+    authorRole: "HR Business Partner, Fintech",
+    readMins: 7,
+    category: "Career",
+    date: "2026-04-27",
+    body: [
+      "The first 90 days set the tone for everything that follows. Spend them listening before you act.",
+      "Map the stakeholders, learn what keeps each leader up at night, and find the one or two early wins that prove you understand the business — not just the policy manual.",
+      "Credibility in an HRBP role is built on judgment under pressure. Earn it early, and the harder conversations later become possible.",
+    ],
+  },
+  {
+    slug: "pay-transparency-india",
+    title: "Pay Transparency Is Coming to India. Are You Ready?",
+    excerpt: "What rising expectations around pay openness mean for your compensation philosophy.",
+    author: "Meera Joshi",
+    authorRole: "Total Rewards Lead",
+    readMins: 6,
+    category: "Compensation",
+    date: "2026-04-10",
+    body: [
+      "Candidates increasingly expect to know what a role pays before they apply. Quiet pay practices are getting harder to defend.",
+      "Transparency doesn't mean publishing everyone's salary. It means having a compensation philosophy you can explain — clear bands, consistent logic, and managers who can have an honest conversation about pay.",
+      "Start by getting your house in order: audit for unexplained gaps, document your bands, and train managers. Openness without fairness underneath only creates new problems.",
+    ],
+  },
+  {
+    slug: "building-an-hr-community-at-work",
+    title: "How to Build an HR Community Inside Your Own Company",
+    excerpt: "Peer support shouldn't only live online. Here's how to create it where you work.",
+    author: "Ananya Iyer",
+    authorRole: "VP People, SaaS",
+    readMins: 5,
+    category: "Community",
+    date: "2026-03-29",
+    body: [
+      "The same isolation HR feels as a profession shows up inside companies, where HR folks are often spread thin across teams.",
+      "A simple monthly forum — no agenda beyond 'what's hard right now' — can change everything. So can a shared channel for wins, and a buddy system for new joiners to the team.",
+      "Community isn't a perk. For a function that carries this much, it's infrastructure.",
+    ],
+  },
+];

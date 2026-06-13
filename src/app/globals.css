@@ -1,0 +1,262 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* =====================================================================
+   HRDC Professional — Editorial Brand System
+   Built on HRDC's OWN brand colors (extracted from the live logo/CSS in
+   docs/audit/00-teardown.md): Logo Red #E40303 + Logo Cream #FFF4D3 + ink,
+   on a warm ivory canvas. Near-monochrome + one hot red accent = bold,
+   ownable, editorial — not a generic SaaS template.
+   WCAG AA notes: white on red #E40303 = 4.87:1 (AA). Small red text on
+   light surfaces uses the deeper #B00202 (6.8:1). Ink on ivory = 15:1.
+   ===================================================================== */
+:root {
+  --radius: 0.625rem; /* 10px — crisp, editorial */
+
+  /* Raw brand */
+  --red: #e40303;
+  --red-deep: #b00202;     /* small red text / hover */
+  --red-bright: #ff1f1f;
+  --cream: #fff4d3;
+  --cream-deep: #f7e6b0;
+  --ink: #1b1613;          /* warm near-black */
+  --ivory: #fbf7ee;        /* page canvas */
+
+  /* Surfaces & ink */
+  --background: #fbf7ee;
+  --foreground: #1b1613;
+  --card: #ffffff;
+  --card-foreground: #1b1613;
+  --popover: #ffffff;
+  --popover-foreground: #1b1613;
+
+  /* Semantic roles */
+  --primary: #e40303;            /* brand red — fills, key CTAs */
+  --primary-foreground: #ffffff; /* 4.87:1 on red */
+
+  --secondary: #fff4d3;          /* cream — warm fills / chips on dark */
+  --secondary-foreground: #4a3a16;
+
+  --accent: #e40303;             /* the hot accent on light surfaces */
+  --accent-foreground: #ffffff;
+
+  --muted: #f1ead9;              /* warm muted surface */
+  --muted-foreground: #6e6357;   /* 5.5:1 on ivory */
+
+  --border: #e9e0cd;             /* warm hairline */
+  --input: #ddd3bd;
+  --ring: #e40303;
+
+  --destructive: #b00202;
+  --destructive-foreground: #ffffff;
+  --success: #15803d;
+  --success-foreground: #ffffff;
+  --warning: #9a6a12;
+  --warning-foreground: #ffffff;
+
+  /* Tag surfaces (repurposed names kept for component compatibility) */
+  --tag-indigo: #fbeed1;            /* neutral cream tag */
+  --tag-indigo-foreground: #5a4318;
+  --tag-teal: #fce3df;              /* "verified" — red tint */
+  --tag-teal-foreground: #8a0a0a;
+  --tag-coral: #221c19;             /* "premium" — ink chip */
+  --tag-coral-foreground: #fff4d3;
+
+  /* Aliases used by components */
+  --brand: #e40303;
+  --brand-dark: #b00202;
+  --brand-50: #fbe7e4;
+  --brand-100: #f6cfc9;
+  --brand-200: #eba79e;
+}
+
+.dark {
+  --background: #14110c;
+  --foreground: #f4eee0;
+  --card: #1d1812;
+  --card-foreground: #f4eee0;
+  --popover: #1d1812;
+  --popover-foreground: #f4eee0;
+
+  --primary: #ff4332;
+  --primary-foreground: #1a0a08;
+  --secondary: #2a2118;
+  --secondary-foreground: #fff4d3;
+  --accent: #ff4332;
+  --accent-foreground: #1a0a08;
+  --muted: #241d15;
+  --muted-foreground: #b4a890;
+  --border: #2e261b;
+  --input: #332a1d;
+  --ring: #ff4332;
+
+  --destructive: #ff5a4a;
+  --destructive-foreground: #1a0a08;
+  --success: #34d399;
+  --success-foreground: #052e1a;
+  --warning: #fbbf24;
+  --warning-foreground: #1c1407;
+
+  --tag-indigo: #2a2118;
+  --tag-indigo-foreground: #ecd9a8;
+  --tag-teal: #3a1714;
+  --tag-teal-foreground: #ffb3a6;
+  --tag-coral: #fff4d3;
+  --tag-coral-foreground: #221c19;
+
+  --brand: #ff4332;
+  --brand-dark: #ff6b5c;
+  --brand-50: #2a1512;
+  --brand-100: #3a1c17;
+  --brand-200: #6a2a22;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+
+  --color-brand: var(--brand);
+  --color-brand-dark: var(--brand-dark);
+  --color-brand-50: var(--brand-50);
+  --color-brand-100: var(--brand-100);
+  --color-brand-200: var(--brand-200);
+  --color-red: var(--red);
+  --color-red-deep: var(--red-deep);
+  --color-cream: var(--cream);
+  --color-cream-deep: var(--cream-deep);
+  --color-ink: var(--ink);
+  --color-ivory: var(--ivory);
+
+  --color-tag-indigo: var(--tag-indigo);
+  --color-tag-indigo-foreground: var(--tag-indigo-foreground);
+  --color-tag-teal: var(--tag-teal);
+  --color-tag-teal-foreground: var(--tag-teal-foreground);
+  --color-tag-coral: var(--tag-coral);
+  --color-tag-coral-foreground: var(--tag-coral-foreground);
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-fraunces), Georgia, "Times New Roman", serif;
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+
+  --animate-marquee: marquee 38s linear infinite;
+  --animate-marquee-rev: marquee-rev 38s linear infinite;
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-accordion-down: accordion-down 0.25s ease-out;
+  --animate-accordion-up: accordion-up 0.25s ease-out;
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@keyframes marquee-rev {
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0); }
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0) rotate(var(--tw-rotate, 0)); }
+  50% { transform: translateY(-10px) rotate(var(--tw-rotate, 0)); }
+}
+@keyframes accordion-down {
+  from { height: 0; opacity: 0; }
+  to { height: var(--radix-accordion-content-height); opacity: 1; }
+}
+@keyframes accordion-up {
+  from { height: var(--radix-accordion-content-height); opacity: 1; }
+  to { height: 0; opacity: 0; }
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+    outline-color: color-mix(in oklch, var(--ring) 45%, transparent);
+  }
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.015em;
+  }
+  ::selection { background: var(--red); color: #fff; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer utilities {
+  .text-balance { text-wrap: balance; }
+  .text-pretty { text-wrap: pretty; }
+
+  /* Red highlighter behind emphasized words */
+  .mark-red {
+    background-image: linear-gradient(transparent 62%, color-mix(in srgb, var(--red) 26%, transparent) 0);
+    padding-inline: 0.05em;
+  }
+  /* Italic serif accent in red */
+  .red-accent { color: var(--red-deep); font-style: italic; }
+
+  .text-gradient-brand {
+    background: linear-gradient(96deg, var(--red) 0%, #ff5630 70%, var(--ink) 140%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  /* Faint warm dotted grid */
+  .bg-grid {
+    background-image: radial-gradient(color-mix(in srgb, var(--ink) 10%, transparent) 1px, transparent 1px);
+    background-size: 22px 22px;
+  }
+  /* Editorial paper texture: subtle diagonal hatch */
+  .bg-hatch {
+    background-image: repeating-linear-gradient(135deg, color-mix(in srgb, var(--ink) 4%, transparent) 0 1px, transparent 1px 9px);
+  }
+
+  .shadow-soft { box-shadow: 0 1px 2px rgba(27,22,19,0.04), 0 10px 30px -16px rgba(27,22,19,0.18); }
+  .shadow-lift { box-shadow: 0 2px 4px rgba(27,22,19,0.06), 0 28px 50px -28px rgba(228,3,3,0.28); }
+}

@@ -1,0 +1,58 @@
+import type { Mentor } from "../types";
+
+export const mentors: Mentor[] = [
+  {
+    name: "Ananya Iyer",
+    initials: "AI",
+    role: "VP People",
+    company: "SaaS",
+    domains: ["HRBP", "Generalist"],
+    focus: "Strategic HR, leadership readiness, executive presence.",
+    years: 16,
+  },
+  {
+    name: "Karthik Reddy",
+    initials: "KR",
+    role: "HR Business Partner",
+    company: "Fintech",
+    domains: ["HRBP"],
+    focus: "Becoming an HRBP, stakeholder influence, first 90 days.",
+    years: 9,
+  },
+  {
+    name: "Sara Pinto",
+    initials: "SP",
+    role: "Head of Talent Acquisition",
+    company: "D2C",
+    domains: ["Recruitment"],
+    focus: "Recruitment careers, hiring strategy, employer brand.",
+    years: 12,
+  },
+  {
+    name: "Meera Joshi",
+    initials: "MJ",
+    role: "Total Rewards Lead",
+    company: "IT Services",
+    domains: ["Payroll", "Compliance"],
+    focus: "Compensation, payroll careers, building rewards expertise.",
+    years: 11,
+  },
+  {
+    name: "Rohan Verma",
+    initials: "RV",
+    role: "People Analytics Lead",
+    company: "Consumer Tech",
+    domains: ["Operations", "Generalist"],
+    focus: "People analytics, HR tech, moving HR up the value chain.",
+    years: 10,
+  },
+  {
+    name: "Diwakar Chauhan",
+    initials: "DC",
+    role: "Founder",
+    company: "HRDC Professional",
+    domains: ["Generalist", "L&D"],
+    focus: "HR career growth, community building, personal brand.",
+    years: 14,
+  },
+];

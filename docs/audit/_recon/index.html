@@ -1,0 +1,1452 @@
+<!DOCTYPE html>
+<html lang="zxx">
+
+<!-- Mirrored from html.awaikenthemes.com/hirable/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 24 Sep 2025 12:40:53 GMT -->
+
+<head>
+    <!-- Meta -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+    <meta name="author" content="Awaiken">
+    <!-- Page Title -->
+    <title>HRDC Professional</title>
+    <!-- Favicon Icon -->
+    <link rel="shortcut icon" type="image/x-icon" href="images/logohrdc.png">
+    <!-- Google Fonts Css-->
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet">
+    <!-- Bootstrap Css -->
+    <link href="css/bootstrap.min.css" rel="stylesheet" media="screen">
+    <!-- SlickNav Css -->
+    <link href="css/slicknav.min.css" rel="stylesheet">
+    <!-- Swiper Css -->
+    <link rel="stylesheet" href="css/swiper-bundle.min.css">
+    <!-- Font Awesome Icon Css-->
+    <link href="css/all.min.css" rel="stylesheet" media="screen">
+    <!-- Animated Css -->
+    <link href="css/animate.css" rel="stylesheet">
+    <!-- Magnific Popup Core Css File -->
+    <link rel="stylesheet" href="css/magnific-popup.css">
+    <!-- Mouse Cursor Css File -->
+    <link rel="stylesheet" href="css/mousecursor.css">
+    <!-- Main Custom Css -->
+    <link href="css/custom.css" rel="stylesheet" media="screen">
+
+
+    <!-- ===== Inline Animation + Utility Styles (scoped, non-destructive) ===== -->
+    <style>
+        /* Micro-interaction variables */
+        :root {
+            --accent: #3b82f6;
+            --muted: #6b7280;
+            --card-bg: #ffffff;
+            --glass: rgba(255,255,255,0.6);
+        }
+
+        /* Reveal / Fade-up for sections */
+        .reveal-fade {
+            opacity: 0;
+            transform: translateY(18px);
+            transition: opacity .6s cubic-bezier(.22,.9,.34,1), transform .6s cubic-bezier(.22,.9,.34,1);
+            will-change: opacity, transform;
+        }
+        .reveal-fade.is-visible {
+            opacity: 1;
+            transform: none;
+        }
+
+        /* Subtle image parallax on hover (non-intrusive) */
+        .img-fluid.reveal-tilt {
+            transform-origin: center;
+            transition: transform .45s ease, box-shadow .45s ease;
+        }
+        .img-fluid.reveal-tilt:hover {
+            transform: translateY(-6px) scale(1.01);
+            box-shadow: 0 18px 40px rgba(2,6,23,0.08);
+        }
+
+        /* Card micro-hover for founder-letter / wwd-card etc. (keeps existing look, just micro-lift) */
+        .founder-letter.reveal-fade,
+        .wwd-card.reveal-fade {
+            transition: transform .28s ease, box-shadow .28s ease;
+        }
+        .founder-letter.reveal-fade.is-visible,
+        .wwd-card.reveal-fade.is-visible {
+            transform: translateY(0);
+        }
+        .founder-letter:hover,
+        .wwd-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 22px 48px rgba(2,6,23,0.08);
+        }
+
+        /* Hero text animate subtle letter spacing and glow */
+        .text-anime-style-2 {
+            display: inline-block;
+            will-change: transform, opacity;
+        }
+
+        /* small animated accent underline */
+        .section-title .text-accent-underline {
+            position: relative;
+            display: inline-block;
+        }
+        .section-title .text-accent-underline::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -6px;
+            height: 4px;
+            width: 0;
+            background: linear-gradient(90deg, var(--accent), #7dd3fc);
+            transition: width .45s cubic-bezier(.22,.9,.34,1);
+            border-radius: 4px;
+            opacity: .95;
+        }
+        .section-title:hover .text-accent-underline::after {
+            width: 72%;
+        }
+
+        /* Floating Back-to-top button (right side) */
+        #scrollTopBtn {
+            position: fixed;
+            right: 18px;
+            bottom: 22px;
+            width: 52px;
+            height: 52px;
+            border-radius: 14px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 1200;
+            background: linear-gradient(180deg,#fff,#f3f7ff);
+            border: 1px solid rgba(15,23,42,0.06);
+            box-shadow: 0 8px 22px rgba(2,6,23,0.08);
+            cursor: pointer;
+            transition: transform .18s ease, opacity .2s ease;
+            opacity: 0;
+            pointer-events: none;
+        }
+        #scrollTopBtn.visible {
+            opacity: 1;
+            pointer-events: auto;
+        }
+        #scrollTopBtn:hover {
+            transform: translateY(-4px) scale(1.03);
+        }
+        #scrollTopBtn svg {
+            width: 20px;
+            height: 20px;
+            fill: var(--accent);
+        }
+
+        /* Minor: animated link underline for CTAs */
+        .csx-btn-primary, .csx-btn-dark, .btn-highlighted {
+            position: relative;
+            overflow: hidden;
+        }
+        .csx-btn-primary::after, .csx-btn-dark::after, .btn-highlighted::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            height: 2px;
+            width: 0;
+            background: var(--accent);
+            transition: width .32s ease;
+            opacity: .9;
+        }
+        .csx-btn-primary:hover::after, .csx-btn-dark:hover::after, .btn-highlighted:hover::after {
+            width: 100%;
+        }
+
+        /* Respect reduced-motion */
+        @media (prefers-reduced-motion: reduce) {
+            .reveal-fade, #scrollTopBtn, .img-fluid.reveal-tilt {
+                transition: none !important;
+            }
+        }
+
+        /* Small-screen adjustments for the floating button not to cover content */
+        @media (max-width: 576px) {
+            #scrollTopBtn { right: 12px; bottom: 14px; width: 48px; height: 48px; }
+        }
+    </style>
+    <!-- ===== End Inline Styles ===== -->
+</head>
+
+<body>
+
+    <!-- Preloader Start -->
+    <div class="preloader">
+        <div class="loading-container">
+            <div class="loading"></div>
+            <div id="loading-icon"><img src="images/logohrdc.png" alt=""></div>
+        </div>
+    </div>
+    <!-- Preloader End -->
+
+    <!-- Topbar Section Start -->
+    <div class="topbar">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8 col-md-6">
+                    <!-- Topbar Contact Information Start -->
+                    <div class="topbar-contact-info">
+                        <ul>
+                            <!--<li><a href="#"><i class="fa-solid fa-envelope"></i>hrdc@hrdcpro.co.in</a></li>-->
+                            <!--<li style="font-size:20px;"><a href="#"></a></li>-->
+                            <marquee width="60%" direction="left" style="font-size:20px; color:#E40303;">
+                                India’s foremost leading HRs Network
+                            </marquee>
+                        </ul>
+                    </div>
+                    <!-- Topbar Contact Information End -->
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <!-- Topbar Social Links Start -->
+                    <div class="topbar-social-links">
+                        <ul>
+                            <li><a target="_blank" href="http://www.youtube.com/@HRDCProfessional/"><i class="fa-brands fa-youtube"></i>YouTube</a></li>
+                            <li><a target="_blank" href="https://www.facebook.com/hrdcprofessional/"><i class="fa-brands fa-facebook-f"></i>facebook</a></li>
+                            <li><a target="_blank" href="https://www.linkedin.com/company/hrdc-professional/"><i class="fab fa-linkedin-in"></i>Linkdin</a></li>
+                        </ul>
+                    </div>
+                    <!-- Topbar Social Links End -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Topbar Section End -->
+
+    <!-- Header Start -->
+    <header class="main-header">
+        <div class="header-sticky">
+            <nav class="navbar navbar-expand-lg">
+                <div class="container">
+                    <!-- Logo Start -->
+                    <a class="navbar-brand" href="index.html">
+                        <img src="images/logohrdc.png" alt="Logo" style="width: 60px;">
+                    </a>
+                    <!-- Logo End -->
+
+                    <!-- Main Menu Start -->
+                    <div class="collapse navbar-collapse main-menu">
+                        <div class="nav-menu-wrapper">
+                            <ul class="navbar-nav mr-auto" id="menu">
+                                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                                <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                                 <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li> 
+                                <li class="nav-item"><a class="nav-link" href="whatwe.html">What We Do</a></li>
+                                <li class="nav-item"><a class="nav-link" href="events.html">Events</a></li>
+                                <!--<li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>-->
+                                <li class="nav-item submenu"><a class="nav-link" href="#">HRDC Policies</a>
+                                    <ul>                                        
+                                        <li class="nav-item"><a class="nav-link" href="accessibility.html">Accessibility Policy</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="disclaimer.html">Disclaimer Policy</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="user-agreement.html">User Agreement</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="privacy-policy.html">Privacy Policy</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="cookie-policy.html">Cookie Policy</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="copyright-policy.html">Copyright Policy</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="brand-policy.html">Brand Policy</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="guest.html">Guest & User Controls Policy</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="grievance.html">Grievance Redressal Policy</a></li>
+                                    </ul>
+                                </li>
+                            </ul>
+                            
+                        </div>
+
+                        <!-- Header Btn Start -->
+                        <div class="header-btn">
+                            <a href="https://app.hrdcprofessional.com/welcome" class="btn-default btn-highlighted">Login</a>
+                        </div>
+                        <!-- Header Btn End -->
+                    </div>
+                    <!-- Main Menu End -->
+                    <div class="navbar-toggle"></div>
+                </div>
+            </nav>
+            <div class="responsive-menu"></div>
+        </div>
+    </header>
+    <!-- Header End -->
+
+    <!-- Hero Section Start -->
+    <div class="hero dark-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-12">
+                    <!-- Hero Content Start -->
+                    <div class="hero-content reveal-fade" data-animate>
+                        <!-- Section Title Start -->
+                        <div class="section-title">
+                            <h3 class="wow fadeInUp">Welcome to India’s Fastest‑Growing HR Community</h3>
+                            <h1 class="text-anime-style-2" data-cursor="-opaque">Connecting HRs <span class="text-accent-underline">Empowering Professionals</span></h1>
+                        </div>
+                        <!-- Section Title End -->
+
+                        <!-- Hero Body Start -->
+                        <div class="hero-body wow fadeInUp" data-wow-delay="0.2s">
+                            <ul>
+                                <li>Grow your influence.</li>
+                                <li>Expand your network.</li>
+                                <li>Unlock new opportunities.</li>
+                            </ul>
+                        </div>
+                        <!-- Hero Body End -->
+                        
+                        <p style="color:#FFFFFF;">
+                            Join us to connect with peers, access HR-exclusive jobs, participate in learning events, and be part of a movement transforming HR from a support function into a strategic force in every organization.
+                        </p>
+
+                        <!-- Hero Button Start -->
+                        <div class="hero-btn wow fadeInUp" data-wow-delay="0.4s">
+                            <a href="https://app.hrdcprofessional.com/welcome" class="btn-default btn-highlighted">Get Started</a>
+                        </div>
+                        <!--<div class="hero-btn wow fadeInUp" data-wow-delay="0.4s">-->
+                        <!--    <a href="#" class="btn-default btn-highlighted">Join Our Community</a>-->
+                        <!--</div>-->
+                        <!--<div class="hero-btn wow fadeInUp" data-wow-delay="0.4s">-->
+                        <!--    <a href="#" class="btn-default btn-highlighted">Explore Opportunities</a>-->
+                        <!--</div>-->
+                        
+                        <!-- Hero Button End -->
+                    </div>
+                    <!-- Hero Content End -->
+                </div>
+
+                <div class="col-lg-12">
+                    <!-- Hero Image Start -->
+                    <div class="hero-image reveal-fade" data-animate>
+                        <figure>
+                            <img src="images/hero-image.png" alt="" class="img-fluid reveal-tilt">
+                        </figure>
+                    </div>
+                    <!-- Hero Image End -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Hero Section End -->
+
+    <!-- Scrolling Ticker Section Start -->
+    <!--<div class="our-scrolling-ticker">-->
+    <!--    <div class="scrolling-ticker-box">-->
+    <!--        <div class="scrolling-content">-->
+    <!--            <span><img src="images/client-logo-1.svg" alt=""></span>-->
+    <!--            <span><img src="images/client-logo-2.svg" alt=""></span>-->
+    <!--            <span><img src="images/client-logo-3.svg" alt=""></span>-->
+    <!--            <span><img src="images/client-logo-4.svg" alt=""></span>-->
+    <!--            <span><img src="images/client-logo-5.svg" alt=""></span>-->
+    <!--            <span><img src="images/client-logo-6.svg" alt=""></span>-->
+    <!--            <span><img src="images/client-logo-1.svg" alt=""></span>-->
+    <!--            <span><img src="images/client-logo-2.svg" alt=""></span>-->
+    <!--            <span><img src="images/client-logo-3.svg" alt=""></span>-->
+    <!--            <span><img src="images/client-logo-4.svg" alt=""></span>-->
+    <!--            <span><img src="images/client-logo-5.svg" alt=""></span>-->
+    <!--            <span><img src="images/client-logo-6.svg" alt=""></span>-->
+    <!--        </div>-->
+
+    <!--        <div class="scrolling-content">-->
+    <!--            <span><img src="images/client-logo-1.svg" alt=""></span>-->
+    <!--            <span><img src="images/client-logo-2.svg" alt=""></span>-->
+    <!--            <span><img src="images/client-logo-3.svg" alt=""></span>-->
+    <!--            <span><img src="images/client-logo-4.svg" alt=""></span>-->
+    <!--            <span><img src="images/client-logo-5.svg" alt=""></span>-->
+    <!--            <span><img src="images/client-logo-6.svg" alt=""></span>-->
+    <!--            <span><img src="images/client-logo-1.svg" alt=""></span>-->
+    <!--            <span><img src="images/client-logo-2.svg" alt=""></span>-->
+    <!--            <span><img src="images/client-logo-3.svg" alt=""></span>-->
+    <!--            <span><img src="images/client-logo-4.svg" alt=""></span>-->
+    <!--            <span><img src="images/client-logo-5.svg" alt=""></span>-->
+    <!--            <span><img src="images/client-logo-6.svg" alt=""></span>-->
+    <!--        </div>-->
+    <!--    </div>-->
+    <!--</div>-->
+    <!-- Scrolling Ticker Section End -->
+
+    <!-- About us Section Start -->
+    <!-- About us Section Start -->
+<div class="about-us">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <div class="col-lg-6">
+                <!-- About Us Images Start -->
+                <div class="about-us-images reveal-fade" data-animate>
+
+                    <div class="about-image-box-1">
+                        <div class="successful-circle-img">
+                            <img src="images/success.png" alt="">
+                        </div>
+
+                        <div class="about-image">
+                            <figure class="image-anime reveal">
+                                <img src="images/about-img-1.jpg" alt="">
+                            </figure>
+                        </div>
+                    </div>
+
+                    <div class="about-image-box-2">
+                        <div class="about-image">
+                            <figure class="image-anime reveal">
+                                <img src="images/about-img-2.jpg" alt="">
+                            </figure>
+                        </div>
+                    </div>
+
+                    <div class="about-image-box-3">
+                        <div class="about-image">
+                            <figure class="image-anime">
+                                <img src="images/about-img-3.jpg" alt="">
+                            </figure>
+                        </div>
+
+                        <div class="years-experience-box">
+                            <h2><span class="counter">08</span></h2>
+                            <p>Years of Service</p>
+                        </div>
+                    </div>
+
+                </div>
+                <!-- About Us Images End -->
+            </div>
+
+            <div class="col-lg-6">
+                <!-- About us Content Start -->
+                <div class="about-us-content reveal-fade" data-animate>
+
+                    <div class="section-title">
+                        <h3 class="wow fadeInUp">About Us</h3>
+                        <h2 class="text-anime-style-2" data-cursor="-opaque">
+                            HRDC Professional <span>Where HRs Connect, Grow & Lead</span>
+                        </h2>
+
+                        <p class="wow fadeInUp" data-wow-delay="0.2s">
+                            HRDC Professional is a collaborative ecosystem dedicated to strengthening 
+                            the HR community across India. Built by HRs, for HRs, we bring together 
+                            Human Resource professionals from every domain — from Recruitment and Payroll 
+                            to Learning & Development, Compliance, HR Business Partnering, and beyond.
+                        </p>
+                    </div>
+
+                    <div class="about-body-list">
+
+                        <!-- Item 1 -->
+                        <div class="about-body-item wow fadeInUp reveal-fade" data-wow-delay="0.4s" data-animate>
+                            <div class="icon-box">
+                                <img src="images/icon-about-body-1.svg" alt="">
+                            </div>
+                            <div class="about-body-item-content">
+                                <h3>We Recognize the Real Work Behind HR</h3>
+                                <p>
+                                    We understand the unseen effort behind every HR professional — 
+                                    the late nights, the policies drafted, the cultures shaped, 
+                                    the people you support, and the responsibilities you carry. 
+                                    HRDC is the platform that recognizes your role, respects your journey, 
+                                    and reinforces your growth.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Item 2 -->
+                        <div class="about-body-item wow fadeInUp reveal-fade" data-wow-delay="0.6s" data-animate>
+                            <div class="icon-box">
+                                <img src="images/icon-about-body-2.svg" alt="">
+                            </div>
+                            <div class="about-body-item-content">
+                                <h3>A Thriving & Growing HR Network</h3>
+                                <p>
+                                    Born from the vision of creating a supportive HR ecosystem, 
+                                    HRDC Professional has grown into a thriving network with 
+                                    over 3,20,000+ followers on LinkedIn and active WhatsApp groups 
+                                    connecting HR professionals across India.
+                                </p>
+                                <p>
+                                    It’s more than a platform — it’s a movement transforming HR 
+                                    from a support function into a strategic powerhouse in every organization.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Item 3 -->
+                        <div class="about-body-item wow fadeInUp reveal-fade" data-wow-delay="0.8s" data-animate>
+                            <div class="icon-box">
+                                <img src="images/icon-about-body-1.svg" alt="">
+                            </div>
+                            <div class="about-body-item-content">
+                                <h3>Your Voice. Your Growth. Your Community.</h3>
+                                <p>
+                                    Join a vibrant community where your voice matters, your expertise 
+                                    is valued, and your career growth becomes unstoppable. 
+                                    Our HRDC community is built by HRs, for HRs — 
+                                    a space where your work is recognized, your voice is heard, 
+                                    and your growth is non-negotiable.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+                <!-- About us Content End -->
+            </div>
+
+        </div>
+    </div>
+</div>
+<!-- About us Section End -->
+    <!-- About us Section End -->
+
+    <!-- Mission • Vision • Goal Section Start -->
+    <div class="mission-vision-goal">
+        <div class="container">
+            <div class="row section-row align-items-center">
+                <div class="col-lg-12">
+                    <div class="section-title reveal-fade" data-animate>
+                        
+                        <h2 class="text-anime-style-2" data-cursor="-opaque" data-wow-delay="0.2s">
+                            Mission <span>• Vision • Goal</span>
+                        </h2>
+                        <p class="wow fadeInUp" data-wow-delay="0.3s">
+                            What drives HRDC Professional forward—today and every day.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mv-grid g-4">
+                <!-- Vision -->
+                <div class="col-lg-4 col-md-6 reveal-fade" data-animate>
+                    <div class="mv-card wow fadeInUp">
+                        <div class="mv-icon">
+                            <img src="images/icon-why-choose-3.svg" alt="">
+                        </div>
+                        <h4 class="mv-title">Our Vision</h4>
+                        <p class="mv-text">
+                            To transform HR from a support function into a strategic force that drives people, culture, and business success.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Mission -->
+                <div class="col-lg-4 col-md-6 reveal-fade" data-animate>
+                    <div class="mv-card wow fadeInUp" data-wow-delay="0.15s">
+                        <div class="mv-icon">
+                            <img src="images/icon-why-choose-2.svg" alt="">
+                        </div>
+                        <h4 class="mv-title">Our Mission</h4>
+                        <p class="mv-text">
+                            To be the most trusted and preferred community for HR professionals and companies — bridging knowledge with practice, talent with opportunity, and people with a powerful network.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Goal -->
+                <div class="col-lg-4 col-md-6 reveal-fade" data-animate>
+                    <div class="mv-card wow fadeInUp" data-wow-delay="0.3s">
+                        <div class="mv-icon">
+                            <img src="images/icon-why-choose-4.svg" alt="">
+                        </div>
+                        <h4 class="mv-title">Our Goal</h4>
+                        <p class="mv-text">
+                            To empower HR professionals through learning, networking, compliance awareness, career support, and continuous professional development.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Mission • Vision • Goal Section End -->
+
+    <!-- Our Services Section Start -->
+    <div class="our-services">
+    <div class="container">
+
+        <!-- Heading Row -->
+        <div class="row section-row align-items-center">
+            <div class="col-lg-7">
+                <div class="section-title reveal-fade" data-animate>
+                    <h2 class="text-anime-style-2" data-cursor="-opaque" data-wow-delay="0.2s">
+                        Strategic HRDC solutions for <span>lasting success</span>
+                    </h2>
+                </div>
+            </div>
+        </div>
+
+        <!-- Why HRDC Content Start -->
+        <div class="row mt-5 align-items-center">
+
+            <!-- LEFT IMAGE -->
+            <div class="col-lg-5 mb-4 mb-lg-0 reveal-fade" data-animate>
+                <img src="images/why.jpg" alt="HRDC Image" class="img-fluid rounded shadow-sm reveal-tilt">
+            </div>
+
+            <!-- RIGHT CONTENT -->
+            <div class="col-lg-7 reveal-fade" data-animate>
+                <div class="hrdc-block">
+
+                    <h3 class="hrdc-heading">Why HRDC?</h3>
+
+                    <p class="hrdc-lead">
+                        We understand the real challenges HR professionals face — often overworked, under-recognized, 
+                        yet expected to build culture, lead change, and drive growth.
+                    </p>
+
+                    <p class="hrdc-sub">
+                        That is why at <strong>HRDC</strong> we:
+                    </p>
+
+                    <ul class="hrdc-list">
+                        <li>Recognize your reality.</li>
+                        <li>Respect your role.</li>
+                        <li>Reinforce your growth.</li>
+                    </ul>
+
+                    <p class="hrdc-lead">
+                        We believe: <strong>“When HR grows, organizations grow.”</strong><br>
+                        When organizations grow, society moves forward.
+                    </p>
+
+                    <p class="hrdc-lead">
+                        HRDC offers you a space where your work is respected, your voice is amplified, 
+                        and your growth is non-negotiable.
+                    </p>
+
+                    <p class="hrdc-strong">
+                        Because when HR grows, companies grow. When companies grow — society moves forward.
+                    </p>
+
+                </div>
+            </div>
+
+        </div>
+        <!-- Why HRDC Content End -->
+
+    </div>
+</div>
+    <!-- Our Services Section End -->
+
+    <!-- Why Choose us Section Start -->
+    <div class="why-choose-us">
+        <div class="container">
+
+            <!-- Title Row -->
+            <div class="row align-items-center">
+                <div class="col-lg-7">
+                    <div class="why-choose-content reveal-fade" data-animate>
+                        <div class="section-title">
+                            <h2 class="text-anime-style-2" data-cursor="-opaque" data-wow-delay="0.2s">
+                                Your trusted partner in HRDC <span>excellence</span>
+                            </h2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Founder Letter Section Start -->
+            <!--<div class="row mt-5 justify-content-center">-->
+            <!--    <div class="col-lg-10">-->
+            <!--        <div class="founder-letter p-4 p-lg-5 shadow-sm rounded reveal-fade" data-animate style="background:#ffffff; border:1px solid #f0f0f0;">-->
+
+            <!--            <h3 class="fw-bold mb-3">👤 Our Leaders</h3>-->
+            <!--            <h4 class="fw-semibold mb-4">Founder & Visionary – <span style="color:#e60000;">Diwakar Chauhan</span></h4>-->
+
+            <!--            <p class="mb-3">-->
+            <!--                Dear HR Professionals,-->
+            <!--            </p>-->
+
+            <!--            <p class="mb-3">-->
+            <!--                Human Resources has always been the silent strength of every organization. We are the ones who shape cultures, resolve conflicts, nurture talent, and stand as the bridge between people and purpose. Yet, so often, our work remains invisible.-->
+            <!--            </p>-->
+
+            <!--            <p class="mb-3">-->
+            <!--                When systems fall silent, becoming a voice is no longer a choice — it becomes a responsibility. It was from this realization that <strong>HRDC Professional</strong> was born as a community built by HRs, for HRs — where your-->
+            <!--                challenges are understood, your efforts are valued, and your growth is our mission.-->
+            <!--            </p>-->
+
+            <!--            <p class="mb-3">-->
+            <!--                HRDC is not about any individual; it’s about all of us — the fresh graduate seeking a first opportunity, the mid-level professional navigating challenges, and the HR leader defining organizational futures. Here, you are not alone. You are part of a family-->
+            <!--                that believes in the power of people.-->
+            <!--            </p>-->
+
+            <!--            <p class="mb-3">-->
+            <!--                Our belief is simple:-->
+            <!--                <strong>when HR grows, companies grow. And when companies grow, society moves forward.</strong> With over <strong>3,16,000+ HR professionals</strong> connected today, we are proving that HR is not just a function in the background,-->
+            <!--                but a force shaping the future of work.-->
+            <!--            </p>-->
+
+            <!--            <p class="mb-4">-->
+            <!--                As you read this, remember —-->
+            <!--                <strong>you are not just a part of HRDC, you are HRDC.</strong> Together, we will rewrite the HR story: from being under-recognized, to being the backbone of progress and transformation.-->
+            <!--            </p>-->
+
+            <!--            <div class="mt-4">-->
+            <!--                <h5 class="fw-bold mb-1">Diwakar Chauhan</h5>-->
+            <!--                <p class="fw-semibold mb-0">Founder – HRDC Professional</p>-->
+            <!--            </div>-->
+
+            <!--        </div>-->
+            <!--    </div>-->
+            <!--</div>-->
+            <!-- Founder Letter Section End -->
+
+        </div>
+    </div>
+    <!-- Why Choose us Section End -->
+
+    <!-- What We Do Section Start -->
+    <div class="what-we-do dark-section">
+        <div class="container-fluid">
+            <style>
+                /* ===== What We Do : Professional + Animations ===== */
+                
+                .what-we-do.dark-section {
+                    background: linear-gradient(180deg, #f7fafc 0%, #f8fbff 100%);
+                }
+                
+                .wwd-wrap {
+                    padding: 56px 16px;
+                }
+                
+                @media (min-width:992px) {
+                    .wwd-wrap {
+                        padding: 72px 24px;
+                    }
+                }
+                /* Heading */
+                
+                .wwd-head h3 {
+                    text-transform: uppercase;
+                    letter-spacing: .14em;
+                    color: #64748b;
+                    margin-bottom: 6px;
+                }
+                
+                .wwd-head p {
+                    color: #475569;
+                    margin: 0;
+                }
+                /* Card */
+                
+                .wwd-card {
+                    background: #ffffff;
+                    border-radius: 16px;
+                    box-shadow: 0 10px 28px rgba(18, 38, 63, .08);
+                    padding: 28px 26px;
+                    height: 100%;
+                    transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+                    border: 1px solid rgba(15, 23, 42, .06);
+                }
+                
+                .wwd-card:hover {
+                    transform: translateY(-6px);
+                    box-shadow: 0 18px 42px rgba(18, 38, 63, .14);
+                    border-color: rgba(59, 130, 246, .35);
+                }
+                /* Icon */
+                
+                .wwd-icon {
+                    width: 56px;
+                    height: 56px;
+                    border-radius: 50%;
+                    background: #e9f2ff;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    margin-bottom: 14px;
+                    transition: transform .25s ease, background .25s ease;
+                }
+                
+                .wwd-card:hover .wwd-icon {
+                    transform: scale(1.05);
+                    background: #e3efff;
+                }
+                
+                .wwd-icon svg {
+                    width: 28px;
+                    height: 28px;
+                    fill: #3b82f6;
+                }
+                
+                .wwd-title {
+                    font-weight: 700;
+                    font-size: 1.08rem;
+                    margin-bottom: 6px;
+                    color: #0f172a;
+                }
+                
+                .wwd-desc {
+                    color: #4b5563;
+                    line-height: 1.65;
+                    margin: 0;
+                }
+                /* --------- Reveal on scroll (CSS states) --------- */
+                
+                .reveal {
+                    opacity: 0;
+                    transform: translateY(22px);
+                    transition: opacity .6s ease, transform .6s ease;
+                }
+                
+                .reveal.is-visible {
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+                /* Staggered delay for cards */
+                
+                .row.g-4 .reveal:nth-child(1) {
+                    transition-delay: .05s;
+                }
+                
+                .row.g-4 .reveal:nth-child(2) {
+                    transition-delay: .12s;
+                }
+                
+                .row.g-4 .reveal:nth-child(3) {
+                    transition-delay: .19s;
+                }
+                
+                .row.g-4 .reveal:nth-child(4) {
+                    transition-delay: .26s;
+                }
+                
+                .row.g-4 .reveal:nth-child(5) {
+                    transition-delay: .33s;
+                }
+                
+                .row.g-4 .reveal:nth-child(6) {
+                    transition-delay: .40s;
+                }
+                /* Reduced motion */
+                
+                @media (prefers-reduced-motion: reduce) {
+                    .reveal {
+                        opacity: 1;
+                        transform: none;
+                        transition: none;
+                    }
+                    .wwd-card,
+                    .wwd-icon {
+                        transition: none;
+                    }
+                }
+            </style>
+
+            <div class="container wwd-wrap">
+                <!-- Section heading -->
+                <div class="row mb-4">
+                    <div class="col-lg-8 wwd-head reveal-fade" data-animate>
+                        <h3 class="mb-1">What We Do</h3>
+                        <p>At HRDC Professional we offer more than job listings. We provide a complete ecosystem designed for HR professionals to thrive.</p>
+                        <p><b>We deliver a complete professional ecosystem designed exclusively for HR growth:</b></p>
+                    </div>
+                </div>
+
+                <!-- Cards grid -->
+                <div class="row g-4">
+                    <!-- Strong HR Community -->
+                    <div class="col-xl-4 col-md-6 reveal-fade" data-animate>
+                        <div class="wwd-card">
+                            <div class="wwd-icon">
+                                <!-- users icon -->
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 11c1.657 0 3-1.79 3-4s-1.343-4-3-4-3 1.79-3 4 1.343 4 3 4Zm-8 0c1.657 0 3-1.79 3-4S9.657 3 8 3 5 4.79 5 7s1.343 4 3 4Zm0 2c-2.761 0-8 1.381-8 4.125V20h10v-2.875C10 14.381 5.761 13 3 13Zm8 7h11v-1.875C22 14.381 16.761 13 14 13c-.732 0-1.51.063-2.312.184.834.54 1.312 1.18 1.312 1.94V20Z"/></svg>
+                            </div>
+                            <div class="wwd-title">Strong HR Community</div>
+                            <p class="wwd-desc">Connect with HR peers and thought leaders for real‑time support, industry insights, and collaborative learning.</p>
+                        </div>
+                    </div>
+
+                    <!-- Voice of HR -->
+                    <div class="col-xl-4 col-md-6 reveal-fade" data-animate>
+                        <div class="wwd-card">
+                            <div class="wwd-icon">
+                                <!-- megaphone -->
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8a3 3 0 0 1 0 6l-6 2H9l-1.2 3H5l1.2-3H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1h2.2L5 5h2.8L10 8h5l6-2Z"/></svg>
+                            </div>
+                            <div class="wwd-title">Voice of HR</div>
+                            <p class="wwd-desc">Share your opinions, publish insights, and contribute to HR discussions that influence workplaces across India.</p>
+                        </div>
+                    </div>
+
+                    <!-- Curated HR Job Hub -->
+                    <div class="col-xl-4 col-md-6 reveal-fade" data-animate>
+                        <div class="wwd-card">
+                            <div class="wwd-icon">
+                                <!-- briefcase -->
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6a2 2 0 0 1 2 2v2h3a2 2 0 0 1 2 2v3h-8v2H10v-2H2V9a2 2 0 0 1 2-2h3V5a2 2 0 0 1 2-2Zm6 4V5H9v2h6ZM2 13h8v2h4v-2h8v4a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-4Z"/></svg>
+                            </div>
+                            <div class="wwd-title">HR‑Exclusive Job Hub</div>
+                            <p class="wwd-desc">Access verified HR job opportunities across industries and experience levels — from entry-level roles to HR Leadership.</p>
+                        </div>
+                    </div>
+
+                    <!-- Events & Networking -->
+                    <div class="col-xl-4 col-md-6 reveal-fade" data-animate>
+                        <div class="wwd-card">
+                            <div class="wwd-icon">
+                                <!-- calendar -->
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2v2H5a2 2 0 0 0-2 2v2h18V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2H7Zm16 8H1v10a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2V10Z"/></svg>
+                            </div>
+                            <div class="wwd-title">Events, Webinars & Meetups</div>
+                            <p class="wwd-desc">Attend free and premium sessions, workshops, masterclasses, and nationwide HR meetups that keep your skills future‑ready.</p>
+                        </div>
+                    </div>
+
+                    <!-- Free HR Trainings -->
+                    <div class="col-xl-4 col-md-6 reveal-fade" data-animate>
+                        <div class="wwd-card">
+                            <div class="wwd-icon">
+                                <!-- graduation cap -->
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1 8l11 5 9-4.091V17h2V8L12 3Zm-5 9.091V16l5 2 5-2v-3.909L12 15l-5-2.909Z"/></svg>
+                            </div>
+                            <div class="wwd-title">Recognition & Spotlight</div>
+                            <p class="wwd-desc">We recognize and celebrate HR professionals for their contributions, achievements, and inspiring journeys.</p>
+                        </div>
+                    </div>
+
+                    <!-- Recognition & Spotlight -->
+                    <div class="col-xl-4 col-md-6 reveal-fade" data-animate>
+                        <div class="wwd-card">
+                            <div class="wwd-icon">
+                                <!-- award -->
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a5 5 0 1 1 0 10A5 5 0 0 1 12 2Zm-3 9.874V22l3-2 3 2v-8.126A7.002 7.002 0 0 1 12 13a7.002 7.002 0 0 1-3-.126Z"/></svg>
+                            </div>
+                            <div class="wwd-title">Mentorship & Guidance</div>
+                            <p class="wwd-desc">Get guided by experienced HR mentors for career planning, interview preparation, professional development, and leadership readiness.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tiny IntersectionObserver for reveal-on-scroll -->
+            <script>
+                (function() {
+                    const els = document.querySelectorAll('.what-we-do .reveal');
+                    if (!('IntersectionObserver' in window)) {
+                        els.forEach(el => el.classList.add('is-visible'));
+                        return;
+                    }
+                    const io = new IntersectionObserver((entries) => {
+                        entries.forEach(entry => {
+                            if (entry.isIntersecting) {
+                                entry.target.classList.add('is-visible');
+                                io.unobserve(entry.target);
+                            }
+                        });
+                    }, {
+                        threshold: 0.15
+                    });
+                    els.forEach(el => io.observe(el));
+                })();
+            </script>
+        </div>
+    </div>
+    <!-- What We Do Section End -->
+
+    <!-- Company Success Section Start -->
+    <div class="company-success" style="width:100%; margin:0; padding:0;">
+        <div class="container csx-join">
+            <!-- UNIQUE WRAPPER TO AVOID CSS MERGE -->
+
+            <style>
+                /* ===== Scoped styles (prefixed with .csx-join) ===== */
+                
+                .csx-join .csx-section {
+                    padding-top: 40px;
+                    padding-bottom: 40px;
+                    width: 100%;
+                }
+                
+                .csx-join .csx-title {
+                    text-align: center;
+                    width: 100%;
+                }
+                
+                .csx-join .csx-cta {
+                    background: #ffffff;
+                    border: 1px solid rgba(15, 23, 42, .08);
+                    border-radius: 16px;
+                    box-shadow: 0 10px 28px rgba(18, 38, 63, .06);
+                    padding: 32px;
+                    max-width: 900px;
+                    margin: 0 auto;
+                    /* CENTER */
+                }
+                
+                .csx-join .csx-cta h3 {
+                    font-weight: 800;
+                    margin: 0 0 6px;
+                    text-align: center;
+                }
+                
+                .csx-join .csx-cta p {
+                    color: #475569;
+                    line-height: 1.75;
+                    margin-bottom: 12px;
+                    text-align: center;
+                }
+                
+                .csx-join .csx-actions {
+                    display: flex;
+                    justify-content: center;
+                    flex-wrap: wrap;
+                    gap: 12px;
+                }
+                
+                .csx-join .csx-btn-primary {
+                    border-radius: 10px;
+                    padding: 10px 18px;
+                    font-weight: 600;
+                    background: #e9f2ff;
+                    border: 1px solid rgba(59, 130, 246, .25);
+                    color: #1d4ed8;
+                    text-decoration: none;
+                    display: inline-block;
+                }
+                
+                .csx-join .csx-btn-primary:hover {
+                    background: #e3efff;
+                }
+                
+                .csx-join .csx-btn-dark {
+                    border-radius: 10px;
+                    padding: 10px 18px;
+                    font-weight: 600;
+                    background: #f3f4f6;
+                    border: 1px solid #e5e7eb;
+                    color: #111827;
+                    text-decoration: none;
+                    display: inline-block;
+                }
+                
+                .csx-join .csx-btn-dark:hover {
+                    background: #e9ecef;
+                }
+                
+                .csx-join .csx-divider {
+                    height: 1px;
+                    background: #eef2f7;
+                    margin: 20px auto;
+                    width: 90%;
+                }
+                
+                .csx-join .csx-social {
+                    display: flex;
+                    justify-content: center;
+                    flex-wrap: wrap;
+                    gap: 10px;
+                }
+                
+                .csx-join .csx-social a {
+                    display: inline-flex;
+                    align-items: center;
+                    gap: 8px;
+                    padding: 10px 14px;
+                    border: 1px solid #e5e7eb;
+                    border-radius: 10px;
+                    color: #0f172a;
+                    text-decoration: none;
+                    font-weight: 600;
+                    transition: transform .15s ease, background .15s ease;
+                }
+                
+                .csx-join .csx-social a:hover {
+                    transform: translateY(-2px);
+                    background: #f8fafc;
+                }
+                
+                .csx-join .csx-contact {
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    gap: 10px;
+                    text-align: center;
+                }
+                
+                .csx-join .csx-contact strong {
+                    color: #0f172a;
+                }
+                
+                @media (max-width:576px) {
+                    .csx-join .csx-cta {
+                        padding: 22px;
+                    }
+                }
+            </style>
+
+            <!-- Heading -->
+<div class="row section-row align-items-center csx-section">
+    <div class="col-lg-12 text-center">
+        <div class="section-title csx-title">
+            <h2 class="text-anime-style-2" data-cursor="-opaque" data-wow-delay="0.2s">
+                Employee-centered solutions for <span>lasting success</span>
+            </h2>
+        </div>
+    </div>
+</div>
+
+<!-- SECTION WITH IMAGE LEFT + CONTENT RIGHT -->
+<div class="row mt-4">
+    <div class="col-lg-12">
+        <!-- CTA Section (Professional Full Width Version) -->
+        <div class="csx-cta text-center">
+
+            <h3>Join the HRDC Community</h3>
+
+            <p style="color:#111827; font-weight:700; font-size:18px;">
+                Become part of something bigger — a nationwide movement redefining the future of HR.
+            </p>
+
+            <p>
+                Ready to join a powerful, purpose-driven HR ecosystem? Here’s what you gain at <strong>HRDC:</strong>
+            </p>
+
+            <ul style="list-style:none; padding:0; max-width:850px; margin:25px auto; text-align:left;">
+
+                <li><strong>✓ A Dynamic HR Network</strong><br>
+                Connect with HR professionals across India — from freshers to senior HR leaders.</li>
+
+                <li class="mt-3"><strong>✓ Verified HR-Exclusive Job Opportunities</strong><br>
+                Explore genuine openings across industries, levels, and specializations.</li>
+
+                <li class="mt-3"><strong>✓ Skill Development & Learning Programs</strong><br>
+                Access webinars, workshops, masterclasses, and on-ground HR events designed to elevate your career.</li>
+
+                <li class="mt-3"><strong>✓ Real-Time Support & Community Guidance</strong><br>
+                Get answers, share insights, and learn from peers instantly through active community groups.</li>
+
+                <li class="mt-3"><strong>✓ A Platform Where Your Voice Matters</strong><br>
+                Publish experiences, share challenges, and contribute to conversations shaping the HR world.</li>
+
+                <li class="mt-3"><strong>✓ Personal & Professional Growth</strong><br>
+                Enhance your visibility, build your reputation, and grow your influence within the HR community.</li>
+
+                <li class="mt-3"><strong>✓ Access to Resources & Practical HR Insights</strong><br>
+                Get templates, HR tools, compliance updates, and best practices curated for everyday HR operations.</li>
+
+                <li class="mt-3"><strong>✓ Mentorship & Career Advancement Support</strong><br>
+                Learn from experienced HR mentors who guide you through interviews, career decisions, and leadership readiness.</li>
+
+                <li class="mt-3"><strong>✓ Opportunities to Lead, Contribute & Make Impact</strong><br>
+                Participate in community discussions, volunteer for initiatives, and inspire fellow HR professionals.</li>
+
+            </ul>
+
+            <div class="csx-divider"></div>
+
+            <p style="font-weight:700; font-size:18px;">
+                This is your community. Your career. Your power. Your people.
+            </p>
+
+            <p>
+                Together, let’s transform HR — from isolation to community, 
+                from challenges to opportunities.
+            </p>
+
+            <!-- Buttons (Unchanged) -->
+            <div class="csx-actions mt-4">
+                <a class="csx-btn-primary" href="https://www.linkedin.com/company/hrdc-professional/" target="_blank" rel="noopener">Join the Community</a>
+                <a class="csx-btn-dark" href="#" target="_blank" rel="noopener">Explore Opportunities</a>
+                <a class="csx-btn-dark" href="#" target="_blank" rel="noopener">Share Your Voice</a>
+            </div>
+
+            <div class="csx-divider"></div>
+
+            <p><strong>HRDC Professional isn’t just a platform — it’s a movement. And this movement begins with you.</strong></p>
+
+            <p class="mb-3">
+                <strong>Form Link for Joining:</strong>
+                <a href="#" target="_blank" rel="noopener">Click here to join</a>
+            </p>
+
+            <!-- Social Links (Unchanged) -->
+            <div class="csx-social">
+                <a href="https://www.linkedin.com/company/hrdc-professional/" target="_blank">LinkedIn</a>
+                <a href="http://www.youtube.com/@HRDCProfessional/" target="_blank">YouTube</a>
+                <a href="https://www.facebook.com/hrdcprofessional/" target="_blank">Facebook</a>
+            </div>
+
+            <div class="csx-divider"></div>
+
+        </div>
+    </div>
+</div>
+
+
+        </div>
+    </div>
+    <!-- Company Success Section End -->
+
+
+    <!-- Scrolling Ticker Section Start -->
+    <div class="our-scrolling-ticker footer-scrolling-ticker">
+        <div class="scrolling-ticker-box">
+            <div class="scrolling-content">
+                <span><img src="images/asterisk-icon.svg" alt="">HRDC Professional</span>
+                <span><img src="images/asterisk-icon.svg" alt="">Strong HR Community</span>
+                <span><img src="images/asterisk-icon.svg" alt="">Voice of HR</span>
+                <span><img src="images/asterisk-icon.svg" alt="">Curated HR Job Hub</span>
+                <span><img src="images/asterisk-icon.svg" alt="">Events & Networking</span>
+                <span><img src="images/asterisk-icon.svg" alt="">Recognition & Spotlight</span>
+                <!-- <span><img src="images/asterisk-icon.svg" alt="">Payroll & Compliance</span> -->
+                <!-- <span><img src="images/asterisk-icon.svg" alt="">Training & Development</span> -->
+                <!-- <span><img src="images/asterisk-icon.svg" alt="">Training & Development</span> -->
+                <!-- <span><img src="images/asterisk-icon.svg" alt="">Outplacement & Employee Relations</span> -->
+            </div>
+
+            <div class="scrolling-content">
+                <span><img src="images/asterisk-icon.svg" alt="">HRDC Professional</span>
+                <span><img src="images/asterisk-icon.svg" alt="">Strong HR Community</span>
+                <span><img src="images/asterisk-icon.svg" alt="">Voice of HR</span>
+                <span><img src="images/asterisk-icon.svg" alt="">Curated HR Job Hub</span>
+                <span><img src="images/asterisk-icon.svg" alt="">Events & Networking</span>
+                <span><img src="images/asterisk-icon.svg" alt="">Recognition & Spotlight</span>
+                <!-- <span><img src="images/asterisk-icon.svg" alt="">Payroll & Compliance</span> -->
+                <!-- <span><img src="images/asterisk-icon.svg" alt="">Training & Development</span> -->
+                <!-- <span><img src="images/asterisk-icon.svg" alt="">Training & Development</span> -->
+                <!-- <span><img src="images/asterisk-icon.svg" alt="">Outplacement & Employee Relations</span> -->
+            </div>
+        </div>
+    </div>
+    <!-- Scrolling Ticker Section End -->
+
+    <!-- Footer Main Start -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="footer-header">
+                        <div class="footer-logo">
+                            <img src="images/logohrdc.png" alt="">
+                        </div>
+
+                        <div class="footer-social-links">
+                            <span>Follow our socials</span>
+                            <ul>
+                                <li><a target="_blank" href="https://www.facebook.com/hrdcprofessional/"><i class="fa-brands fa-facebook-f"></i></a></li>
+                                <li><a target="_blank" href="https://www.linkedin.com/company/hrdc-professional/"><i class="fab fa-linkedin-in"></i></a></li>
+                                <li><a target="_blank" href="http://www.youtube.com/@HRDCProfessional/"><i class="fa-brands fa-youtube"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6">
+                    <div class="footer-links">
+                        <h3>quick links</h3>
+                        <ul>
+                            <!-- <li><a href="index.html">Home</a></li> -->
+                            <li><a href="about.html">About HRDC</a></li>
+                            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                            <!--<li><a href="#">Social Media Links (LinkedIn, YouTube, Facebook)</a></li>-->
+                            <li><a href="#">Partner With Us</a></li>
+                            <li><a href="#">Terms & Conditions</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!--<div class="col-lg-3 col-md-4 col-6">-->
+                <!--    <div class="footer-links">-->
+                <!--        <h3>Contact & Support</h3>-->
+                <!--        <ul>-->
+                <!--            <li><a href="contact.html">Contact Form</a></li>-->
+                <!--            <li><a href="#">Community Support Chat (WhatsApp / Bot)</a></li>-->
+
+                <!--        </ul>-->
+                <!--    </div>-->
+                <!--</div>-->
+
+                <!--<div class="col-lg-3 col-md-5">-->
+                <!--    <div class="footer-links">-->
+                <!--        <h3>get in touch</h3>-->
+
+                <!--        <div class="footer-contact-item">-->
+                <!--            <div class="icon-box">-->
+                <!--                <i class="fab fa-whatsapp"></i>-->
+                <!--            </div>-->
+                <!--            <div class="footer-contact-content">-->
+                <!--                <p><a href="tel:+123465789">(+91) 8677886779</a></p>-->
+                <!--            </div>-->
+                <!--        </div>-->
+
+                <!--        <div class="footer-contact-item">-->
+                <!--            <div class="icon-box">-->
+                <!--                <i class="fa-solid fa-envelope"></i>-->
+                <!--            </div>-->
+                <!--            <div class="footer-contact-content">-->
+                <!--                <p><a href="mailto:hrdc@hrdcpro.co.in">hrdc@hrdcpro.co.in</a></p>-->
+                <!--            </div>-->
+                <!--        </div>-->
+
+                <!--    </div>-->
+                <!--</div>-->
+
+                <!--<div class="col-lg-3 col-md-7">-->
+                <!--    <div class="footer-newsletter-box footer-links">-->
+                <!--        <h3>subscribe</h3>-->
+                <!--        <p>Stay updated with the latest HR trends expert tips insights your inbox.</p>-->
+
+                <!--        <div class="newsletter-form">-->
+                <!--            <form id="newsletterForm" action="#" method="POST">-->
+                <!--                <div class="form-group">-->
+                <!--                    <input type="email" name="email" class="form-control" id="mail" placeholder="Your Email" required="">-->
+                <!--                    <button type="submit" class="newsletter-btn"><img src="images/arrow-accent.svg" alt=""></button>-->
+                <!--                </div>-->
+                <!--            </form>-->
+                <!--        </div>-->
+                <!--    </div>-->
+                <!--</div>-->
+
+                <div class="col-lg-12">
+                    <div class="footer-copyright-text">
+                        <p>Copyright © 2025 All Rights Reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Footer Main End -->
+
+    <!-- ===== Floating Back-to-Top Button (added, non-destructive) ===== -->
+    <button id="scrollTopBtn" aria-label="Back to top" title="Back to top">
+        <!-- simple arrow icon -->
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l-8 8h5v8h6v-8h5z"/></svg>
+    </button>
+
+    <!-- Jquery Library File -->
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <!-- Bootstrap js file -->
+    <script src="js/bootstrap.min.js"></script>
+    <!-- Validator js file -->
+    <script src="js/validator.min.js"></script>
+    <!-- SlickNav js file -->
+    <script src="js/jquery.slicknav.js"></script>
+    <!-- Swiper js file -->
+    <script src="js/swiper-bundle.min.js"></script>
+    <!-- Counter js file -->
+    <script src="js/jquery.waypoints.min.js"></script>
+    <script src="js/jquery.counterup.min.js"></script>
+    <!-- Magnific js file -->
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <!-- SmoothScroll -->
+    <script src="js/SmoothScroll.js"></script>
+    <!-- Parallax js -->
+    <script src="js/parallaxie.js"></script>
+    <!-- MagicCursor js file -->
+    <script src="js/gsap.min.js"></script>
+    <script src="js/magiccursor.js"></script>
+    <!-- Text Effect js file -->
+    <script src="js/SplitText.js"></script>
+    <script src="js/ScrollTrigger.min.js"></script>
+    <!-- YTPlayer js File -->
+    <script src="js/jquery.mb.YTPlayer.min.js"></script>
+    <!-- Wow js file -->
+    <script src="js/wow.min.js"></script>
+    <!-- Main Custom js file -->
+    <script src="js/function.js"></script>
+
+    <!-- ===== Inline JS: Reveal, GSAP hero micro-anim, Back-to-top behavior ===== -->
+    <script>
+        (function () {
+            'use strict';
+
+            /* Reveal-on-scroll for elements with [data-animate] or .reveal-fade */
+            const animateTargets = document.querySelectorAll('[data-animate], .reveal-fade, .reveal');
+            if ('IntersectionObserver' in window) {
+                const io = new IntersectionObserver((entries, obs) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('is-visible');
+                            // small stagger for children
+                            const children = entry.target.querySelectorAll('.reveal-fade, .reveal');
+                            if (children.length) {
+                                children.forEach((c, i) => {
+                                    c.style.transitionDelay = (i * 60) + 'ms';
+                                    c.classList.add('is-visible');
+                                });
+                            }
+                            obs.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.12 });
+
+                animateTargets.forEach(el => io.observe(el));
+            } else {
+                animateTargets.forEach(el => el.classList.add('is-visible'));
+            }
+
+            /* GSAP hero micro-animation if gsap loaded */
+            try {
+                if (window.gsap) {
+                    // animate the hero headline words gently
+                    const heroText = document.querySelectorAll('.hero .text-anime-style-2');
+                    heroText.forEach(el => {
+                        gsap.fromTo(el, { y: 18, opacity: 0 }, {
+                            y: 0, opacity: 1, duration: 0.9, ease: "power3.out", stagger: 0.08, delay: 0.25
+                        });
+                    });
+
+                    // small floating animation for hero image
+                    const heroImg = document.querySelector('.hero-image img');
+                    if (heroImg) {
+                        gsap.to(heroImg, { y: -8, duration: 6, repeat: -1, yoyo: true, ease: "sine.inOut", opacity: 1 });
+                    }
+                }
+            } catch (e) { console.warn('GSAP animation failed', e); }
+
+            /* Back-to-top button behavior */
+            const scrollBtn = document.getElementById('scrollTopBtn');
+            const showAt = 240; // px
+            function toggleScrollBtn() {
+                if (window.scrollY > showAt) {
+                    scrollBtn.classList.add('visible');
+                } else {
+                    scrollBtn.classList.remove('visible');
+                }
+            }
+            // initial
+            toggleScrollBtn();
+            window.addEventListener('scroll', toggleScrollBtn, { passive: true });
+
+            // smooth scroll to top on click (instant jump acceptable, but smooth is better)
+            scrollBtn.addEventListener('click', function (e) {
+                e.preventDefault();
+                // if browser supports scroll behavior smooth
+                try {
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                } catch (err) {
+                    window.scrollTo(0, 0);
+                }
+            });
+
+            /* Improve accessibility: show button on keyboard focus */
+            scrollBtn.addEventListener('keyup', function(e){ if(e.key === 'Enter') scrollBtn.click(); });
+
+            /* Small polish: delay removing preloader (if present) */
+            window.addEventListener('load', function () {
+                const pre = document.querySelector('.preloader');
+                if (pre) {
+                    setTimeout(() => {
+                        pre.classList.add('loaded');
+                        pre.style.opacity = 0;
+                        pre.style.pointerEvents = 'none';
+                        setTimeout(() => pre.remove(), 400);
+                    }, 300);
+                }
+            });
+
+        })();
+    </script>
+
+</body>
+
+<!-- Mirrored from html.awaikenthemes.com/hirable/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 24 Sep 2025 12:41:16 GMT -->
+
+</html>
