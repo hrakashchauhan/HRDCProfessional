@@ -11,6 +11,9 @@ import { pillars } from "./seed/pillars";
 import { faqs } from "./seed/faqs";
 import { mentors } from "./seed/mentors";
 import { policies, policySlugs } from "./seed/policies";
+import { users } from "./seed/users";
+import { posts } from "./seed/posts";
+import { applications } from "./seed/applications";
 import type { HrDomain, JobLevel } from "./types";
 
 export const getPillars = () => pillars;
@@ -50,3 +53,10 @@ export const JOB_LEVELS: JobLevel[] = ["Fresher", "Mid", "Senior", "Leadership"]
 /* Policies */
 export const getPolicy = (slug: string) => policies[slug];
 export const getPolicySlugs = () => policySlugs;
+
+/* Users & community */
+export const getUsers = () => users;
+export const getUserByHandle = (handle: string) => users.find((u) => u.handle === handle);
+export const getUserById = (id: string) => users.find((u) => u.id === id);
+export const getPosts = () => posts;
+export const getApplications = () => applications;
