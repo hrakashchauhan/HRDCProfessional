@@ -1,8 +1,6 @@
 import { Container } from "@/components/ui/container";
 import { Reveal } from "@/components/ui/reveal";
-import { Spark } from "@/components/brand/spark";
 
-/** Editorial page hero reused across all secondary marketing pages. */
 export function PageHeader({
   eyebrow,
   title,
@@ -15,23 +13,23 @@ export function PageHeader({
   children?: React.ReactNode;
 }) {
   return (
-    <section className="relative overflow-hidden border-b border-border bg-ivory bg-hatch">
-      <div aria-hidden className="pointer-events-none absolute -right-32 -top-32 size-[28rem] rounded-full bg-red/5 blur-3xl" />
-      <Container className="relative py-16 sm:py-20 lg:py-24">
+    <section className="relative overflow-hidden border-b-[3px] border-ink bg-paper">
+      <Container className="relative py-14 sm:py-18 lg:py-20">
         <Reveal>
-          <span className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-red-deep">
-            <Spark className="size-3.5 text-accent" />
+          <span className="inline-block border-[3px] border-ink bg-yellow px-3 py-1 font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-ink shadow-[4px_4px_0_#0a0a0a]">
             {eyebrow}
           </span>
         </Reveal>
         <Reveal delay={0.05}>
-          <h1 className="mt-5 max-w-3xl text-balance font-display text-4xl font-medium leading-[1.05] tracking-[-0.02em] text-foreground sm:text-5xl lg:text-6xl">
+          <h1 className="mt-6 max-w-3xl text-balance text-4xl font-black leading-[1.0] tracking-[-0.025em] text-foreground sm:text-5xl lg:text-6xl">
             {title}
           </h1>
         </Reveal>
         {lede && (
           <Reveal delay={0.1}>
-            <p className="mt-6 max-w-2xl text-pretty text-lg leading-relaxed text-muted-foreground">{lede}</p>
+            <p className="mt-5 max-w-2xl text-pretty text-lg font-medium leading-relaxed text-muted-foreground">
+              {lede}
+            </p>
           </Reveal>
         )}
         {children && (

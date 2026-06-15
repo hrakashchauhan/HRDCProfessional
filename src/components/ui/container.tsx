@@ -1,4 +1,4 @@
-import { cn } from "@/lib/utils";
+﻿import { cn } from "@/lib/utils";
 
 /** Centered max-width content container with responsive gutters. */
 export function Container({ className, ...props }: React.ComponentProps<"div">) {
@@ -24,7 +24,7 @@ export function Eyebrow({ className, children }: { className?: string; children:
   return (
     <span
       className={cn(
-        "inline-flex items-center gap-2 rounded-full border border-border bg-card px-3 py-1 text-xs font-semibold uppercase tracking-wider text-muted-foreground shadow-soft",
+        "inline-flex items-center gap-2 rounded-full border border-border bg-card px-3 py-1 text-xs font-semibold uppercase tracking-wider text-muted-foreground shadow-[3px_3px_0_#0a0a0a]",
         className,
       )}
     >

@@ -144,3 +144,77 @@ export interface FeedPost {
 
 export type ApplicationStatus = "Applied" | "Under review" | "Shortlisted" | "Not selected";
 
+/* ----------------------------- Notifications ------------------------------ */
+
+export type NotificationKind = "like" | "comment" | "mention" | "job" | "event" | "mentor" | "system" | "follow";
+
+export interface AppNotification {
+  id: string;
+  kind: NotificationKind;
+  actor?: string; // user handle
+  text: string;
+  href: string;
+  ago: string;
+  read: boolean;
+}
+
+/* ------------------------------- Messaging -------------------------------- */
+
+export interface Message {
+  id: string;
+  from: string; // user handle ("me" for the current user)
+  body: string;
+  ago: string;
+}
+
+export interface Conversation {
+  id: string;
+  withHandle: string; // the other participant's handle
+  lastAgo: string;
+  unread: number;
+  messages: Message[];
+}
+
+/* ------------------------------ Mentorship -------------------------------- */
+
+export type MentorshipStatus = "Requested" | "Accepted" | "Scheduled" | "Completed";
+
+export interface MentorshipSession {
+  id: string;
+  mentorHandle: string;
+  topic: string;
+  date: string; // ISO
+  time: string;
+  status: MentorshipStatus;
+}
+
+/* ------------------------------- Spotlight -------------------------------- */
+
+export interface SpotlightMember {
+  handle: string;
+  reason: string;
+  highlight: string;
+}
+
+/* --------------------------------- Admin ---------------------------------- */
+
+export type ModerationKind = "post" | "job" | "company" | "comment" | "event";
+export type ModerationStatus = "Pending" | "Approved" | "Rejected";
+
+export interface ModerationItem {
+  id: string;
+  kind: ModerationKind;
+  title: string;
+  detail: string;
+  reporter?: string;
+  ago: string;
+  status: ModerationStatus;
+}
+
+export interface AdminMetric {
+  label: string;
+  value: string;
+  delta: string;
+  trend: "up" | "down" | "flat";
+}
+

@@ -6,7 +6,6 @@ import { Button } from "@/components/ui/button";
 import { PageHeader } from "@/components/marketing/page-header";
 import { MvgSection } from "@/components/marketing/sections/mvg-section";
 import { CtaBand } from "@/components/marketing/sections/cta-band";
-import { Spark } from "@/components/brand/spark";
 
 export const metadata: Metadata = {
   title: "About Us",
@@ -15,15 +14,27 @@ export const metadata: Metadata = {
 };
 
 const proof = [
-  { v: "8+", l: "Years of service" },
-  { v: "3,20,000+", l: "Community members" },
-  { v: "25+", l: "Cities with meetups" },
+  { v: "8+", l: "Years of service", fill: "bg-yellow" },
+  { v: "3,20,000+", l: "Community members", fill: "bg-teal text-white" },
+  { v: "25+", l: "Cities with meetups", fill: "bg-cobalt text-white" },
 ];
 
 const whys = [
-  { t: "By HRs, for HRs", d: "Every part of HRDC is shaped by practitioners who do this job every day — not by outsiders guessing at it." },
-  { t: "Community over content", d: "Anyone can publish articles. We build relationships, meetups and mentorship that actually change careers." },
-  { t: "Trust, verified", d: "Verified jobs, real members, genuine conversations. We protect the signal so you don't drown in noise." },
+  {
+    t: "By HRs, for HRs",
+    d: "Every part of HRDC is shaped by practitioners who do this job every day — not by outsiders guessing at it.",
+    fill: "bg-yellow",
+  },
+  {
+    t: "Community over content",
+    d: "Anyone can publish articles. We build relationships, meetups and mentorship that actually change careers.",
+    fill: "bg-paper",
+  },
+  {
+    t: "Trust, verified",
+    d: "Verified jobs, real members, genuine conversations. We protect the signal so you don't drown in noise.",
+    fill: "bg-red text-white",
+  },
 ];
 
 export default function AboutPage() {
@@ -34,7 +45,7 @@ export default function AboutPage() {
         title={
           <>
             A movement, not a directory —{" "}
-            <span className="red-accent font-semibold">built by HRs, for HRs.</span>
+            <span className="inline-block bg-red px-2 text-white">built by HRs, for HRs.</span>
           </>
         }
         lede="HRDC Professional began with a simple belief: HR is the most human job in any company, and it deserves a community that sees it. Eight years on, that community is 3,20,000+ strong."
@@ -43,17 +54,17 @@ export default function AboutPage() {
       {/* Origin story */}
       <Section>
         <Container>
-          <div className="grid gap-12 lg:grid-cols-12">
+          <div className="grid gap-10 lg:grid-cols-12 lg:gap-12">
             <Reveal className="lg:col-span-7">
-              <span className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-red-deep">
-                <Spark className="size-3.5 text-accent" /> Our story
+              <span className="inline-block border-[3px] border-ink bg-ink px-3 py-1 font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-yellow">
+                Our story
               </span>
-              <h2 className="mt-5 font-display text-3xl font-medium leading-tight tracking-tight text-foreground sm:text-4xl">
+              <h2 className="mt-6 text-balance text-3xl font-black uppercase leading-[1.02] tracking-[-0.025em] text-foreground sm:text-4xl">
                 It started with the work no one sees.
               </h2>
-              <div className="mt-5 space-y-4 text-lg leading-relaxed text-muted-foreground">
+              <div className="mt-6 space-y-4 text-lg font-medium leading-relaxed text-muted-foreground">
                 <p>
-                  Founded by <strong className="font-semibold text-foreground">Diwakar Chauhan</strong>, an HR
+                  Founded by <strong className="font-black text-foreground">Diwakar Chauhan</strong>, an HR
                   professional who knew the reality first-hand — the late nights, the countless resumes screened, the
                   policies drafted, the cultures quietly shaped — HRDC set out to give HR a home.
                 </p>
@@ -66,11 +77,14 @@ export default function AboutPage() {
             </Reveal>
 
             <Reveal delay={0.08} className="lg:col-span-5">
-              <div className="grid gap-px overflow-hidden rounded-2xl border border-border bg-border">
+              <div className="grid gap-4">
                 {proof.map((p) => (
-                  <div key={p.l} className="flex items-baseline justify-between bg-card px-6 py-7">
-                    <span className="font-display text-4xl font-semibold tracking-tight text-red">{p.v}</span>
-                    <span className="text-sm font-medium text-muted-foreground">{p.l}</span>
+                  <div
+                    key={p.l}
+                    className={`flex items-baseline justify-between border-[3px] border-ink px-6 py-7 shadow-[5px_5px_0_#0a0a0a] ${p.fill}`}
+                  >
+                    <span className="text-4xl font-black tracking-[-0.025em]">{p.v}</span>
+                    <span className="font-mono text-[11px] font-bold uppercase tracking-[0.14em]">{p.l}</span>
                   </div>
                 ))}
               </div>
@@ -82,19 +96,24 @@ export default function AboutPage() {
       <MvgSection />
 
       {/* Why HRDC */}
-      <Section className="bg-secondary text-secondary-foreground">
+      <Section>
         <Container>
           <Reveal>
-            <h2 className="max-w-2xl font-display text-3xl font-medium leading-tight tracking-tight text-ink sm:text-4xl">
+            <span className="inline-block border-[3px] border-ink bg-yellow px-3 py-1 font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-ink shadow-[4px_4px_0_#0a0a0a]">
+              The difference
+            </span>
+            <h2 className="mt-6 max-w-2xl text-balance text-3xl font-black uppercase leading-[1.02] tracking-[-0.025em] text-foreground sm:text-4xl">
               Why HRDC?
             </h2>
           </Reveal>
-          <div className="mt-12 grid gap-x-12 gap-y-8 sm:grid-cols-3">
+          <div className="mt-12 grid gap-5 sm:grid-cols-3">
             {whys.map((w, i) => (
-              <Reveal key={w.t} delay={i * 0.07}>
-                <div className="border-t-2 border-ink/80 pt-5">
-                  <h3 className="font-display text-lg font-semibold text-ink">{w.t}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-ink/65">{w.d}</p>
+              <Reveal key={w.t} delay={i * 0.07} className="h-full">
+                <div
+                  className={`flex h-full flex-col border-[3px] border-ink p-6 shadow-[5px_5px_0_#0a0a0a] ${w.fill}`}
+                >
+                  <h3 className="text-xl font-black uppercase tracking-tight">{w.t}</h3>
+                  <p className="mt-3 text-sm font-medium leading-relaxed opacity-80">{w.d}</p>
                 </div>
               </Reveal>
             ))}

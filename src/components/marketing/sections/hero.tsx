@@ -1,123 +1,128 @@
 import Link from "next/link";
-import { ArrowRight, BadgeCheck, MapPin, CalendarDays } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { Container } from "@/components/ui/container";
 import { Button } from "@/components/ui/button";
 import { Reveal } from "@/components/ui/reveal";
 import { Counter } from "@/components/ui/counter";
-import { Spark } from "@/components/brand/spark";
 
 export function Hero() {
   return (
-    <section className="relative overflow-hidden border-b border-border bg-ivory bg-hatch">
-      <div aria-hidden className="pointer-events-none absolute -right-40 -top-40 -z-0 size-[36rem] rounded-full bg-red/5 blur-3xl" />
-      <Container className="relative grid items-center gap-14 py-16 lg:grid-cols-12 lg:gap-10 lg:py-24">
-        {/* Left — editorial headline */}
-        <div className="lg:col-span-7">
-          <Reveal>
-            <div className="flex items-center gap-3">
-              <span className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-red-deep">
-                <Spark className="size-3.5 text-accent" />
-                India&apos;s HR community · Est. 2018
-              </span>
-              <span className="h-px flex-1 bg-ink/15" />
-            </div>
-          </Reveal>
+    <section className="relative overflow-hidden border-b-[3px] border-ink bg-paper">
+      <Container className="relative py-14 lg:py-20">
+        {/* Kicker stamp */}
+        <Reveal>
+          <span className="inline-block border-[3px] border-ink bg-yellow px-3 py-1.5 font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-ink shadow-[4px_4px_0_#0a0a0a]">
+            ★ India&apos;s HR Community · Est. 2018
+          </span>
+        </Reveal>
 
-          <Reveal delay={0.05}>
-            <h1 className="mt-6 font-display text-[2.75rem] font-medium leading-[1.02] tracking-[-0.02em] text-foreground sm:text-6xl lg:text-[4.25rem]">
-              Connecting HRs.
-              <br />
-              Empowering{" "}
-              <span className="red-accent font-semibold">Professionals.</span>
-            </h1>
-          </Reveal>
+        <div className="mt-6 grid items-start gap-10 lg:grid-cols-12 lg:gap-16">
+          {/* Left — headline */}
+          <div className="lg:col-span-7">
+            <Reveal delay={0.04}>
+              <h1 className="text-[2.8rem] font-black leading-[0.96] tracking-[-0.03em] text-ink sm:text-6xl lg:text-[5rem]">
+                CONNECTING HRs.{" "}
+                <br />
+                <span className="inline-block bg-red px-3 text-white">
+                  EMPOWERING
+                </span>{" "}
+                <br />
+                PROFESSIONALS.
+              </h1>
+            </Reveal>
 
-          <Reveal delay={0.1}>
-            <p className="mt-6 max-w-xl text-pretty text-lg leading-relaxed text-muted-foreground">
-              Grow your influence. Expand your network. Unlock new opportunities — in India&apos;s largest community{" "}
-              <span className="mark-red font-medium text-foreground">built by HRs, for HRs.</span>
-            </p>
-          </Reveal>
+            <Reveal delay={0.08}>
+              <p className="mt-6 max-w-lg text-pretty text-lg font-medium leading-relaxed text-foreground/75">
+                Grow your influence. Expand your network. Unlock new
+                opportunities — in India&apos;s largest community{" "}
+                <mark className="mark-yellow bg-transparent font-bold text-ink">
+                  built by HRs, for HRs.
+                </mark>
+              </p>
+            </Reveal>
 
-          <Reveal delay={0.15}>
-            <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center">
-              <Button asChild variant="accent" size="xl">
-                <Link href="/signup">
-                  Join Free <ArrowRight className="size-4" />
-                </Link>
-              </Button>
-              <Button asChild variant="outline" size="xl">
-                <Link href="/community">Explore the community</Link>
-              </Button>
-            </div>
-          </Reveal>
-
-          <Reveal delay={0.2}>
-            <p className="mt-6 text-sm text-muted-foreground">
-              <span className="font-semibold text-foreground">Free forever</span> for HR professionals · No credit card ·
-              Join 3,20,000+ members
-            </p>
-          </Reveal>
-        </div>
-
-        {/* Right — bold red stat panel with floating product cards */}
-        <div className="lg:col-span-5">
-          <Reveal delay={0.12}>
-            <div className="relative">
-              {/* Red panel */}
-              <div className="relative overflow-hidden rounded-2xl bg-primary p-8 text-cream shadow-lift sm:p-10">
-                <div aria-hidden className="absolute inset-0 bg-hatch opacity-[0.15]" />
-                <Spark className="absolute right-6 top-6 size-6 text-cream/40" />
-                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-cream/70">The community</p>
-                <p className="mt-4 font-display text-6xl font-semibold leading-none tracking-tight sm:text-7xl">
-                  <Counter value={320000} suffix="+" />
-                </p>
-                <p className="mt-3 max-w-[16rem] text-sm leading-relaxed text-cream/80">
-                  HR professionals — and growing every single day across India.
-                </p>
-                <div className="mt-7 grid grid-cols-3 gap-3 border-t border-cream/20 pt-6">
-                  {[
-                    { v: "8+", l: "Years" },
-                    { v: "25+", l: "Cities" },
-                    { v: "1,200+", l: "Jobs" },
-                  ].map((s) => (
-                    <div key={s.l}>
-                      <p className="font-display text-2xl font-semibold leading-none">{s.v}</p>
-                      <p className="mt-1 text-[11px] uppercase tracking-wide text-cream/60">{s.l}</p>
-                    </div>
-                  ))}
-                </div>
+            <Reveal delay={0.12}>
+              <div className="mt-8 flex flex-wrap items-center gap-3">
+                <Button
+                  asChild
+                  size="xl"
+                  className="rounded-sm border-[3px] border-ink bg-red text-white font-black shadow-[5px_5px_0_#0a0a0a] transition-all hover:bg-red hover:translate-x-[5px] hover:translate-y-[5px] hover:shadow-none"
+                >
+                  <Link href="/signup">
+                    Join Free ✦ <ArrowRight className="size-4" />
+                  </Link>
+                </Button>
+                <Button
+                  asChild
+                  size="xl"
+                  variant="outline"
+                  className="rounded-sm border-[3px] border-ink font-bold shadow-[5px_5px_0_#0a0a0a] transition-all hover:bg-yellow hover:translate-x-[5px] hover:translate-y-[5px] hover:shadow-none"
+                >
+                  <Link href="/community">Explore the community</Link>
+                </Button>
               </div>
+            </Reveal>
 
-              {/* Floating verified-job mini card */}
-              <div className="absolute -left-5 -top-5 hidden rotate-[-4deg] sm:block">
-                <div className="flex items-center gap-2.5 rounded-xl border border-border bg-card px-3.5 py-2.5 shadow-lift">
-                  <div className="grid size-8 place-items-center rounded-lg bg-tag-teal text-tag-teal-foreground">
-                    <BadgeCheck className="size-4" />
-                  </div>
-                  <div className="leading-tight">
-                    <p className="text-xs font-semibold text-foreground">Verified HR roles</p>
-                    <p className="text-[11px] text-muted-foreground">Updated daily</p>
-                  </div>
-                </div>
-              </div>
+            <Reveal delay={0.16}>
+              <p className="mt-5 font-mono text-[12px] font-bold uppercase tracking-[0.1em] text-foreground/50">
+                ✓ Free forever · ✓ No credit card · ✓ 3,20,000+ members
+              </p>
+            </Reveal>
+          </div>
 
-              {/* Floating event mini card */}
-              <div className="absolute -bottom-6 -right-4 hidden rotate-[5deg] sm:block">
-                <div className="flex items-center gap-2.5 rounded-xl border border-border bg-card px-3.5 py-2.5 shadow-lift">
-                  <div className="grid size-8 place-items-center rounded-lg bg-ink text-cream">
-                    <CalendarDays className="size-4" />
-                  </div>
-                  <div className="leading-tight">
-                    <p className="text-xs font-semibold text-foreground">Meetups near you</p>
-                    <p className="inline-flex items-center gap-1 text-[11px] text-muted-foreground">
-                      <MapPin className="size-3" /> 25+ cities
-                    </p>
+          {/* Right — collage stat board */}
+          <div className="lg:col-span-5">
+            <Reveal delay={0.1}>
+              <div className="relative">
+                {/* Main stat box */}
+                <div className="relative border-[3px] border-ink bg-ink p-7 shadow-[7px_7px_0_#e40303] sm:p-9">
+                  <span className="font-mono text-[11px] font-bold uppercase tracking-[0.18em] text-yellow/70">
+                    The Community
+                  </span>
+                  <p className="mt-3 text-[3.8rem] font-black leading-none tracking-tight text-yellow sm:text-[4.6rem]">
+                    <Counter value={320000} suffix="+" />
+                  </p>
+                  <p className="mt-2 text-sm font-medium leading-relaxed text-white/70">
+                    HR professionals across India — growing every day.
+                  </p>
+                  <div className="mt-6 grid grid-cols-3 gap-0 border-t-[2px] border-white/20 pt-5">
+                    {[
+                      { v: "8+", l: "Years" },
+                      { v: "25+", l: "Cities" },
+                      { v: "1,200+", l: "Jobs" },
+                    ].map((s, i) => (
+                      <div key={s.l} className={i > 0 ? "border-l-[2px] border-white/20 pl-4" : ""}>
+                        <p className="text-2xl font-black text-white leading-none">{s.v}</p>
+                        <p className="mt-0.5 font-mono text-[10px] font-bold uppercase tracking-wide text-white/50">{s.l}</p>
+                      </div>
+                    ))}
                   </div>
                 </div>
+
+                {/* Sticker 1 — rotated yellow — verified jobs */}
+                <div
+                  className="absolute -left-6 -top-6 hidden border-[3px] border-ink bg-yellow px-4 py-3 shadow-[5px_5px_0_#0a0a0a] sm:block"
+                  style={{ transform: "rotate(-5deg)", "--rot": "-5deg" } as React.CSSProperties}
+                >
+                  <p className="font-mono text-[10px] font-bold uppercase tracking-wide text-ink">
+                    Verified HR Roles
+                  </p>
+                  <p className="mt-0.5 text-xl font-black text-ink">1,200+</p>
+                </div>
+
+                {/* Sticker 2 — rotated teal — meetups */}
+                <div
+                  className="absolute -bottom-5 -right-5 hidden border-[3px] border-ink bg-teal px-4 py-3 shadow-[5px_5px_0_#0a0a0a] sm:block"
+                  style={{ transform: "rotate(4deg)", "--rot": "4deg" } as React.CSSProperties}
+                >
+                  <p className="font-mono text-[10px] font-bold uppercase tracking-wide text-white">
+                    Meetups near you
+                  </p>
+                  <p className="mt-0.5 text-xl font-black text-white">25+ Cities</p>
+                </div>
               </div>
-            </div>
-          </Reveal>
+            </Reveal>
+          </div>
         </div>
       </Container>
     </section>

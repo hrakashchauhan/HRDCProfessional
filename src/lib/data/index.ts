@@ -14,6 +14,12 @@ import { policies, policySlugs } from "./seed/policies";
 import { users } from "./seed/users";
 import { posts } from "./seed/posts";
 import { applications } from "./seed/applications";
+import { groups } from "./seed/groups";
+import { resources } from "./seed/resources";
+import { notifications } from "./seed/notifications";
+import { conversations } from "./seed/messages";
+import { spotlightMembers, mentorshipSessions } from "./seed/spotlight";
+import { moderationQueue, adminMetrics, signupTrend } from "./seed/admin";
 import type { HrDomain, JobLevel } from "./types";
 
 export const getPillars = () => pillars;
@@ -60,3 +66,38 @@ export const getUserByHandle = (handle: string) => users.find((u) => u.handle ==
 export const getUserById = (id: string) => users.find((u) => u.id === id);
 export const getPosts = () => posts;
 export const getApplications = () => applications;
+
+/* Groups */
+export const getGroups = () => groups;
+export const getGroupById = (id: string) => groups.find((g) => g.id === id);
+
+/* Resources */
+export const getResources = () => resources;
+export const getResourceCategories = () => Array.from(new Set(resources.map((r) => r.category)));
+
+/* Notifications */
+export const getNotifications = () => notifications;
+export const getUnreadNotificationCount = () => notifications.filter((n) => !n.read).length;
+
+/* Messages */
+export const getConversations = () => conversations;
+export const getConversationById = (id: string) => conversations.find((c) => c.id === id);
+export const getTotalUnreadMessages = () => conversations.reduce((sum, c) => sum + c.unread, 0);
+
+/* Spotlight & mentorship */
+export const getSpotlightMembers = () => spotlightMembers;
+export const getMentorshipSessions = () => mentorshipSessions;
+
+/* Registered events (My Events) — mock pre-registrations for the demo member */
+export const REGISTERED_EVENT_SLUGS = [
+  "hr-leadership-masterclass-strategic-influence",
+  "south-india-hr-meetup-bengaluru",
+];
+export const getRegisteredEvents = () =>
+  getAllEvents().filter((e) => REGISTERED_EVENT_SLUGS.includes(e.slug));
+
+/* Admin */
+export const getModerationQueue = () => moderationQueue;
+export const getPendingModeration = () => moderationQueue.filter((m) => m.status === "Pending");
+export const getAdminMetrics = () => adminMetrics;
+export const getSignupTrend = () => signupTrend;

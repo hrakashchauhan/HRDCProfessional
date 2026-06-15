@@ -4,25 +4,24 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/utils";
 
 const buttonVariants = cva(
-  "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full font-medium transition-all outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 active:scale-[0.98]",
+  "inline-flex items-center justify-center gap-2 whitespace-nowrap font-bold transition-all outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 rounded-sm border-[3px] border-ink",
   {
     variants: {
       variant: {
-        // Editorial: ink = neutral primary, accent = brand red, secondary = cream
-        default: "bg-ink text-ivory shadow-soft hover:bg-ink/90",
-        accent: "bg-primary text-primary-foreground shadow-soft hover:bg-red-deep",
-        secondary: "bg-secondary text-secondary-foreground border border-cream-deep hover:brightness-[0.98]",
-        outline: "border border-ink/20 bg-transparent text-foreground hover:bg-ink/[0.04] hover:border-ink/35",
-        ghost: "text-foreground hover:bg-ink/[0.05]",
-        link: "text-red-deep underline-offset-4 hover:underline rounded-md",
-        destructive: "bg-destructive text-destructive-foreground shadow-soft hover:brightness-95",
+        default: "bg-ink text-paper shadow-[4px_4px_0_#0a0a0a] hover:translate-x-[4px] hover:translate-y-[4px] hover:shadow-none",
+        accent:  "bg-red text-white shadow-[4px_4px_0_#0a0a0a] hover:bg-red hover:translate-x-[4px] hover:translate-y-[4px] hover:shadow-none",
+        secondary: "bg-yellow text-ink shadow-[4px_4px_0_#0a0a0a] hover:bg-yellow hover:translate-x-[4px] hover:translate-y-[4px] hover:shadow-none",
+        outline: "border-[3px] border-ink bg-paper text-ink shadow-[4px_4px_0_#0a0a0a] hover:bg-yellow hover:translate-x-[4px] hover:translate-y-[4px] hover:shadow-none",
+        ghost: "border-transparent shadow-none text-foreground hover:bg-yellow hover:border-ink",
+        link: "border-transparent shadow-none text-red underline-offset-4 hover:underline",
+        destructive: "bg-destructive text-destructive-foreground shadow-[4px_4px_0_#0a0a0a] hover:translate-x-[4px] hover:translate-y-[4px] hover:shadow-none",
       },
       size: {
-        sm: "h-9 px-4 text-sm",
-        default: "h-11 px-5 text-sm",
-        lg: "h-12 px-6 text-base",
-        xl: "h-14 px-8 text-base font-semibold",
-        icon: "size-11",
+        sm:      "h-9  px-4  text-sm",
+        default: "h-11 px-5  text-sm",
+        lg:      "h-12 px-6  text-base",
+        xl:      "h-14 px-8  text-base",
+        icon:    "size-11",
       },
     },
     defaultVariants: { variant: "default", size: "default" },

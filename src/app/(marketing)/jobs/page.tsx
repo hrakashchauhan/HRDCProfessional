@@ -20,7 +20,7 @@ export default function JobsPage() {
         eyebrow="HR-Exclusive Job Hub"
         title={
           <>
-            Verified HR roles. <span className="red-accent font-semibold">Zero noise.</span>
+            Verified HR roles. <span className="mark-yellow">Zero noise.</span>
           </>
         }
         lede="Every role here is HR-specific and verified before it goes live. Browse as a guest — sign in free to save roles, apply, and track your applications."

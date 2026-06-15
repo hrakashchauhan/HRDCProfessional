@@ -1,8 +1,6 @@
 import { cn } from "@/lib/utils";
-import { Spark } from "@/components/brand/spark";
 import { Reveal } from "@/components/ui/reveal";
 
-/** Editorial section header: red spark eyebrow + serif title + optional lede. */
 export function SectionHeading({
   eyebrow,
   title,
@@ -19,22 +17,26 @@ export function SectionHeading({
   return (
     <Reveal
       className={cn(
-        "flex flex-col gap-5",
+        "flex flex-col gap-4",
         align === "center" ? "items-center text-center" : "items-start text-left",
         className,
       )}
     >
       {eyebrow && (
-        <span className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-red-deep">
-          <Spark className="size-3.5 text-accent" />
+        <span className="inline-block border-[3px] border-ink bg-ink px-3 py-1 font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-yellow">
           {eyebrow}
         </span>
       )}
-      <h2 className="max-w-2xl text-balance font-display text-[2rem] font-semibold leading-[1.08] tracking-tight text-foreground sm:text-[2.75rem]">
+      <h2 className="max-w-2xl text-balance text-[2rem] font-black leading-[1.0] tracking-[-0.025em] text-foreground sm:text-[2.75rem]">
         {title}
       </h2>
       {description && (
-        <p className={cn("max-w-xl text-pretty text-base leading-relaxed text-muted-foreground", align === "center" && "mx-auto")}>
+        <p
+          className={cn(
+            "max-w-xl text-pretty text-base leading-relaxed text-muted-foreground font-medium",
+            align === "center" && "mx-auto",
+          )}
+        >
           {description}
         </p>
       )}

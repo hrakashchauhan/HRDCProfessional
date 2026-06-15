@@ -30,12 +30,14 @@ export default async function PolicyPage({ params }: { params: Promise<{ slug: s
       <PageHeader eyebrow="HRDC Policies" title={doc.title} lede={doc.summary} />
       <Section>
         <Container>
-          <div className="grid gap-12 lg:grid-cols-12">
+          <div className="grid gap-10 lg:grid-cols-12">
             {/* Policy nav */}
             <aside className="lg:col-span-3">
-              <div className="lg:sticky lg:top-24">
-                <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">All policies</p>
-                <ul className="mt-3 flex flex-col gap-1">
+              <div className="border-[3px] border-ink bg-card p-5 shadow-[5px_5px_0_#0a0a0a] lg:sticky lg:top-24">
+                <p className="font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-muted-foreground">
+                  All policies
+                </p>
+                <ul className="mt-4 flex flex-col gap-1.5">
                   {policyNav.map((p) => {
                     const active = p.href === `/policies/${doc.slug}`;
                     return (
@@ -43,8 +45,10 @@ export default async function PolicyPage({ params }: { params: Promise<{ slug: s
                         <Link
                           href={p.href}
                           aria-current={active ? "page" : undefined}
-                          className={`block rounded-lg px-3 py-2 text-sm transition-colors ${
-                            active ? "bg-secondary font-semibold text-foreground" : "text-muted-foreground hover:bg-muted hover:text-foreground"
+                          className={`block border-2 px-3 py-2 text-sm font-bold transition-colors ${
+                            active
+                              ? "border-ink bg-yellow text-ink"
+                              : "border-transparent text-muted-foreground hover:border-ink hover:bg-paper hover:text-foreground"
                           }`}
                         >
                           {p.label}
@@ -58,17 +62,21 @@ export default async function PolicyPage({ params }: { params: Promise<{ slug: s
 
             {/* Content */}
             <div className="lg:col-span-9">
-              <p className="text-sm text-muted-foreground">Last updated {formatArticleDate(doc.updated)}</p>
-              <Prose className="mt-6">
-                {doc.sections.map((s) => (
-                  <Fragment key={s.heading}>
-                    <h2>{s.heading}</h2>
-                    {s.paragraphs.map((p, i) => (
-                      <p key={i}>{p}</p>
-                    ))}
-                  </Fragment>
-                ))}
-              </Prose>
+              <div className="border-[3px] border-ink bg-card p-7 shadow-[5px_5px_0_#0a0a0a] sm:p-9">
+                <span className="inline-block border-2 border-ink bg-paper px-2.5 py-1 font-mono text-[11px] font-bold uppercase tracking-[0.08em] text-ink">
+                  Last updated {formatArticleDate(doc.updated)}
+                </span>
+                <Prose className="mt-7">
+                  {doc.sections.map((s) => (
+                    <Fragment key={s.heading}>
+                      <h2>{s.heading}</h2>
+                      {s.paragraphs.map((p, i) => (
+                        <p key={i}>{p}</p>
+                      ))}
+                    </Fragment>
+                  ))}
+                </Prose>
+              </div>
             </div>
           </div>
         </Container>

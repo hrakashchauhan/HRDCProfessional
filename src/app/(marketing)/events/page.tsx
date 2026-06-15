@@ -20,7 +20,7 @@ export default function EventsPage() {
         eyebrow="Events, Webinars & Meetups"
         title={
           <>
-            Learn, network and <span className="red-accent font-semibold">show up.</span>
+            Learn, network and <span className="mark-yellow">show up.</span>
           </>
         }
         lede="Free webinars and community meetups, plus premium masterclasses with HR leaders. Online and across 25+ cities — register free as a member."

@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import * as React from "react";
 import * as TabsPrimitive from "@radix-ui/react-tabs";
@@ -9,7 +9,7 @@ const Tabs = TabsPrimitive.Root;
 function TabsList({ className, ...props }: React.ComponentProps<typeof TabsPrimitive.List>) {
   return (
     <TabsPrimitive.List
-      className={cn("inline-flex items-center gap-1 rounded-xl border border-border bg-card p-1 shadow-soft", className)}
+      className={cn("inline-flex items-center gap-1 rounded-xl border border-border bg-card p-1 shadow-[3px_3px_0_#0a0a0a]", className)}
       {...props}
     />
   );

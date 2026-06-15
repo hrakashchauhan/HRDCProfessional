@@ -3,7 +3,7 @@
 import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import { users } from "@/lib/data/seed/users";
-import { SESSION_COOKIE } from "./roles";
+import { SESSION_COOKIE, roleMeta } from "./roles";
 
 /** Dev sign-in: set the session cookie for a demo user and go to their landing. */
 export async function signInAs(userId: string) {
@@ -16,8 +16,7 @@ export async function signInAs(userId: string) {
     path: "/",
     maxAge: 60 * 60 * 24 * 7,
   });
-  // Admin console is built in B4; until then admins land on the app.
-  redirect("/app");
+  redirect(user.role === "guest" ? "/app" : roleMeta[user.role].landing);
 }
 
 export async function signOut() {

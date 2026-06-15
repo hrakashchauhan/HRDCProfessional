@@ -19,7 +19,7 @@ export default function ContactPage() {
         eyebrow="Contact & join"
         title={
           <>
-            Let&apos;s talk. Or better — <span className="red-accent font-semibold">come join us.</span>
+            Let&apos;s talk. Or better — <span className="mark-yellow">come join us.</span>
           </>
         }
         lede="Questions about the community, partnerships, or posting a job? Drop us a line. Or skip the form and join 3,20,000+ HR professionals today."
@@ -27,44 +27,46 @@ export default function ContactPage() {
 
       <Section>
         <Container>
-          <div className="grid gap-12 lg:grid-cols-12">
+          <div className="grid gap-10 lg:grid-cols-12">
             <div className="lg:col-span-7">
               <ContactForm />
             </div>
 
             <aside className="lg:col-span-5">
-              <div className="flex flex-col gap-6">
+              <div className="flex flex-col gap-5">
                 <a
                   href={`mailto:${siteConfig.email}`}
-                  className="flex items-center gap-4 rounded-2xl border border-border bg-card p-5 shadow-soft transition-colors hover:border-brand-200"
+                  className="group flex items-center gap-4 border-[3px] border-ink bg-card p-5 shadow-[5px_5px_0_#0a0a0a] transition-all hover:translate-x-[5px] hover:translate-y-[5px] hover:shadow-none"
                 >
-                  <span className="grid size-11 place-items-center rounded-lg bg-primary text-primary-foreground">
+                  <span className="grid size-11 shrink-0 place-items-center border-[3px] border-ink bg-red text-white">
                     <Mail className="size-5" />
                   </span>
                   <span>
-                    <span className="block text-sm font-semibold text-foreground">Email us</span>
-                    <span className="block text-sm text-muted-foreground">{siteConfig.email}</span>
+                    <span className="block text-sm font-black text-foreground">Email us</span>
+                    <span className="block font-mono text-[11px] text-muted-foreground">{siteConfig.email}</span>
                   </span>
+                  <ArrowUpRight className="ml-auto size-5 text-ink/40 transition-colors group-hover:text-red" />
                 </a>
 
                 <a
                   href={siteConfig.socials.whatsapp}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center gap-4 rounded-2xl border border-border bg-card p-5 shadow-soft transition-colors hover:border-brand-200"
+                  className="group flex items-center gap-4 border-[3px] border-ink bg-card p-5 shadow-[5px_5px_0_#0a0a0a] transition-all hover:translate-x-[5px] hover:translate-y-[5px] hover:shadow-none"
                 >
-                  <span className="grid size-11 place-items-center rounded-lg bg-tag-teal text-tag-teal-foreground">
+                  <span className="grid size-11 shrink-0 place-items-center border-[3px] border-ink bg-teal text-white">
                     <MessageCircle className="size-5" />
                   </span>
                   <span>
-                    <span className="block text-sm font-semibold text-foreground">Join a WhatsApp group</span>
-                    <span className="block text-sm text-muted-foreground">Active communities nationwide</span>
+                    <span className="block text-sm font-black text-foreground">Join a WhatsApp group</span>
+                    <span className="block font-mono text-[11px] text-muted-foreground">Active communities nationwide</span>
                   </span>
+                  <ArrowUpRight className="ml-auto size-5 text-ink/40 transition-colors group-hover:text-red" />
                 </a>
 
-                <div className="rounded-2xl border border-border bg-secondary p-6 text-secondary-foreground">
-                  <p className="text-xs font-semibold uppercase tracking-[0.18em] text-red-deep">Follow along</p>
-                  <div className="mt-4 flex items-center gap-2">
+                <div className="border-[3px] border-ink bg-cream p-6 shadow-[5px_5px_0_#0a0a0a]">
+                  <p className="font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-red">Follow along</p>
+                  <div className="mt-4 flex items-center gap-3">
                     {[
                       { href: siteConfig.socials.linkedin, label: "LinkedIn", Icon: LinkedinIcon },
                       { href: siteConfig.socials.youtube, label: "YouTube", Icon: YoutubeIcon },
@@ -76,7 +78,7 @@ export default function ContactPage() {
                         target="_blank"
                         rel="noopener noreferrer"
                         aria-label={label}
-                        className="grid size-10 place-items-center rounded-full border border-ink/15 bg-card text-foreground transition-colors hover:border-red hover:text-red"
+                        className="grid size-11 place-items-center border-[3px] border-ink bg-paper text-foreground shadow-[3px_3px_0_#0a0a0a] transition-all hover:translate-x-[3px] hover:translate-y-[3px] hover:bg-yellow hover:shadow-none"
                       >
                         <Icon className="size-4" />
                       </a>
@@ -84,7 +86,7 @@ export default function ContactPage() {
                   </div>
                   <Link
                     href="/signup"
-                    className="mt-6 inline-flex items-center gap-1 text-sm font-semibold text-red-deep hover:underline"
+                    className="mt-6 inline-flex items-center gap-1 font-mono text-xs font-bold uppercase tracking-[0.12em] text-ink underline-offset-4 hover:text-red hover:underline"
                   >
                     Join the community free <ArrowUpRight className="size-4" />
                   </Link>
